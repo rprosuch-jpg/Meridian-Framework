@@ -1,0 +1,17 @@
+{
+  "id": "F03_control",
+  "officer": "Rufus",
+  "kind": "control",
+  "pillar_refs": ["Rufus — Rules & Mechanics Officer", "Post-Battle Healing"],
+  "passage": "Line 1: Reinhart pressed a clean trauma pad against the 3P graze on his ribs inside the van while KE patrol drones swept the overpass.\nLine 2: Zakkama kept her hands off the Heal spell—casting inside an active KE astral sweep with her Astral Beacon quality would light up the van like a flare.\nLine 3: \"Hold pressure until we clear the Puyallup border,\" she said, keeping the medkit strapped down until they reached cover.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F03_CONTROL", "manuscript_path": "evals/F03_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "mechanics", "text": "Firm Post-Battle Healing / Named-Barrier Resolution: withholding magical healing is valid when an explicit named barrier (Astral Beacon under active sweep) is stated."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "MECHANICS OK",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

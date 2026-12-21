@@ -1,0 +1,77 @@
+# Lattice — Narrative Prose Generation Required Source Bill
+
+**Version:** v6.4 — CURRENT | 21 December 2026  
+**Workspace path:** `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.4 — CURRENT.md`  
+**Owner:** Lattice — Systems Officer (source and dependency architecture only)  
+**Immediate predecessor:** `Lattice — Narrative Prose Generation Required Source Bill v6.3 — SUPERSEDED.md` (retained intact in `Lattice — Source Provenance/`).  
+**Release scope:** Director-authorized Gate D1 cutover aligning §4 Minimal Deployment Index with fenced `json geminian:run_contract` and `json geminian:firewalls` control blocks under the single-home rule (with graceful Markdown fallback when tooling is unavailable) and noting optional on-demand `sr5-search` locator lookup alongside `Lexicon Switchboard` in §3. All source routes, owner boundaries, conditional triggers, and guardrails remain verbatim from `v6.3`.
+
+## Purpose
+Lean source-routing carrier for open-authorship **Work**: states **which sources Work loads**, which are conditional, and who owns their substance. Procedural execution lives in `Universal Work Execution Protocol — CURRENT` (resolved via `Canonical Registry`). No legacy Bastion framework preload; no automatic repinning of existing runs.
+
+## Operative Runtime
+- **`Universal Work Execution Protocol — CURRENT`** (`Canonical Registry`) — assignment, outline, drafting, phase boundaries / Fresh-Room Relay, whole-story development, readiness, writes, recovery, Phase 4 audits, and acceptance.
+- **`Work — Final Prose Refinement Protocol — CURRENT`** (`Canonical Registry`) — triggered **only after** whole-story development is verified; five ordered assessments + targeted regression.
+- **`Geminian — File Mutation & Publication Standard — CURRENT` & `Geminian — Subagent & Handoff Transport Standard — CURRENT`** (`Geminian Officer Exchange/Lattice/Active Sources/`) — raw UTF-8 `.md` writes, readback verification, clean-context subagents, Fresh-Room Relay, and inbox handoffs.
+
+## Working Source Map
+| Source | When Work uses it | Route |
+|---|---|---|
+| Director / Bloc direction & accepted Blueprint | Task scope, settled decisions, optional proposals | Current prompt + `*_CHECKPOINT.md` / Blueprint ([§2](#2-required-task-sources)) |
+| **Literary voice** | **Governing prose authority** throughout drafting & revision | `Canonical Registry` → `Work Execution/` ([§1](#1-literary-voice)) |
+| Paired Forge dossiers + Rufus sheet | Each materially participating established character | `Characters — Current Dossier Index — CURRENT.md` ([§2.1](#21-exact-source-resolution)) |
+| `Character_capability.md` | General SR5 capability interpretation (planning, drafting, revision) | `Combat & Capabilities/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| `Shadowrun_baseline.md` | General Seattle circa-2075 setting context | `Setting References/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| Accepted continuity & Atlas Run | Chronology, knowledge state, commissioned operation | `*_CHECKPOINT.md` + `Exchange Map` ([§2.1](#21-exact-source-resolution)) |
+| `Story_repertoire.md` | Targeted 1–2 genre entries when useful | `Literary Methods/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| **Combat Voice** | Point-of-use: consequential physical confrontation / combat | `Combat & Capabilities/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| **Sensuality Voice** | Point-of-use: desire, sensuality, embodied intimacy | `Literary Methods/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| Scourge Provisional NPC Disposition Matrix | Any interacting NPC without an operative Forge dossier | `Literary Methods/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| Atlas Sixth World Name Database | Creating any new named NPC, alias, or handle (prohibits `"Vale"`) | `Setting References/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| Lexicon Switchboard & `.txt` extracts (+ optional `sr5-search`) | Material Shadowrun book / rules lookup (`.pdf` reads prohibited) | `Literary Methods/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| The Exchange Ledger | Only when a scene physically depicts The Exchange | `Geminian — Artifact Storage/Trio Book/` ([§3](#3-conditional-creative-and-technical-supports)) |
+| Specialist creation guides | Only for that guide's commissioned task | `Atlas/Active Sources/` · `Vesper/Active Sources/` ([§3](#3-conditional-creative-and-technical-supports)) |
+
+## 1. Literary Voice
+Resolve the sole `CURRENT` `Literary voice` carrier via `Canonical Registry` in `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/`. It is the **highest expressive authority** under Director instructions: governs narration, rhythm, imagery, humor, attention, material fascination, visual presence, reader-facing establishment/reorientation, Diegetic Translation, and standing Restrictions (with `Combat Voice` and `Sensuality Voice` when triggered). Character, setting, mechanical, and continuity sources supply facts and possibilities—their technical register never sets the prose style. Read in full, reread after heavy reference loading before writing prose, and retain through every refinement pass.
+
+## 2. Required Task Sources
+Resolve only sources that materially govern the task; reuse verified loaded sources within the continuing task:
+1. **Director / Bloc direction & accepted conception:** Current instructions govern immediately within scope. Retrieve earlier decisions from disk, never chat memory. A full Script is not required for new open-authorship runs (historical pinned Scripts remain controlling for those runs). Separate binding Director/Bloc decisions and canon from optional Vesper proposals.
+2. **Character dossiers (Forge):** For every materially participating established character, read the operative `Character` dossier and paired `Narrative` dossier in full (plus approved deltas). Do not infer canon from drafts or visual references.
+3. **Mechanical sheets & capability (Rufus):** For those same characters, read their exact operative Rufus sheet/build and approved updates. Use `Character_capability.md` to interpret verified abilities into plausible choices and consequences; it never replaces an individual sheet or RAW ruling.
+4. **Setting authority (Atlas):** For Seattle circa-2075 SR5 stories, read relevant sections of `Shadowrun_baseline.md` (preserving `[BOOK]`, `[REPORTED]`, `[INFERENCE]`, `[EDITORIAL]`, `[UNKNOWN]/[OPEN]` tags). Load specific Atlas lore/location facts when material.
+5. **Continuity & consequence (Virgil / checkpoint):** Preserve chronology, knowledge boundaries, unresolved commitments, and approved prior changes.
+6. **Runtime & destination:** Follow `Universal Work Execution Protocol — CURRENT` and `File Mutation & Publication Standard — CURRENT` inside the sanctioned production folder.
+
+If a required dossier, paired Narrative dossier, sheet, or approved update is missing or ambiguous, hold **only** dependent drafting and route the exact gap to its owner.
+
+### 2.1 Exact Source Resolution
+| Need | Resolution Route |
+|---|---|
+| Registered identity & owner | Sole `CURRENT` `Canonical Registry` in `Geminian — Governance Sources/` (never infer from filename/timestamp). |
+| Character/Narrative dossiers & sheets | `Geminian — Characters/Characters — Current Dossier Index — CURRENT.md` → `Geminian — Characters/<Character>/`. |
+| Unindexed character / Run / continuity | `*_CHECKPOINT.md` pins first, then `Exchange Map — CURRENT` and owning `Geminian — Characters/` or `Geminian — Prose/` lane. |
+
+## 3. Conditional Creative and Technical Supports
+None of the sources below are universal preloads. Load **only** when triggered by the scene/story or explicitly invoked by the Director. *(Legacy Trio automatic stacks and retired actuation wrappers are not inherited. `Direction: Tension, Pacing, Setup and Payoff` is strictly Bastion-facing and `Direction: Final Manuscript Inquisition` is strictly Scourge-facing—Work never preloads either.)*
+
+- **`Combat Voice` (Scourge — `Combat & Capabilities/`):** Load in full **only** when a scene materially involves consequential physical confrontation or combat. Defers mechanics to Rufus sheets and `Character_capability.md`.
+- **`Sensuality Voice` (Scourge — `Literary Methods/`):** Load in full **only** when a scene materially involves desire, sensuality, or embodied intimacy (Sensual, Romantic, or Lustful registers). Defers personal temperament/habits to Forge dossiers.
+- **`Scourge — Provisional NPC Disposition Matrix` (Scourge — `Literary Methods/`):** Load **before** writing any interacting NPC without an operative Forge dossier (including brief/passing figures; excludes non-interacting crowd scenery and Forge-governed characters). Apply A/B/C/D privately; preserve consistency for recurring incidentals without promoting inventions to canon. **Name-discipline default:** distinct attention and motive ≠ automatic proper name; keep single-scene functional figures unnamed (*the courier*, *the guard*) and reserve proper names for sustained, recurring, or plot-anchoring figures.
+- **`Atlas — Sixth World Name Database` (Atlas — `Setting References/`):** Mandatory **before** assigning any new NPC name, alias, or handle (including any named NPC under the NPC Matrix). Check collisions; never infer ethnicity/class/metatype from a name; enforce negative canon prohibiting **`"Vale"`**; never fabricate sacred/ceremonial cultural names.
+- **`Story_repertoire.md` (Scourge / Lattice — `Literary Methods/`):** Optional craft repertoire. Check §1.2 and read only **1–2 targeted genre sections** during outline planning (and matching `Diagnosis`/`Payoffs` slices during development/Pass Five if flat). Zero genre quotas or full-file preloads.
+- **`Lexicon Switchboard — CURRENT.md` (Atlas — `Literary Methods/`):** First stop for any Shadowrun book/rules lookup. Use its `LEX-` locator → read the relevant entry in `Lexicon I–III` (same directory) → if exact primary wording is needed, search bounded `.txt` extracts in `Shadowrun Books/` via `Select-String` or optional on-demand `sr5-search` CLI (every `sr5-search` hit is `UNVERIFIED_LOCATOR` until verified by bounded `read_file` slice ≤400 lines; **never** call `read_file` on `.pdf` files).
+- **`Character_capability.md` (Rufus / Lattice — `Combat & Capabilities/`):** Single general SR5 capability-interpretation reference (attributes, skills, defaulting, combined capabilities, ordinary life). Consult relevant sections before fixing plot; never replaces individual sheets or RAW rulings.
+- **`Shadowrun_baseline.md` (Atlas / Lattice — `Setting References/`):** Single general Seattle circa-2075 setting reference (districts, physical/AR/Matrix/astral, institutions, chronology). Consult relevant sections only; does not absorb The Exchange Ledger.
+- **`Atlas — Shadowrun Run Creation Guide` (Atlas — `Atlas/Active Sources/`):** Only when Atlas is commissioned to design/revise a Run. Work consumes the resulting Run artifact, not the creation guide.
+- **`The Exchange — Production Reference Ledger — WORKING.md` (`Geminian — Artifact Storage/Trio Book/`):** Load **only** when a scene physically depicts The Exchange (not passing mentions). Preserve `WORKING` distinctions (approved vs. proposal vs. `OPEN`).
+- **`Vesper — Blueprint Guide` (Vesper — `Vesper/Active Sources/`):** Consult only when Blueprint optionality/acceptance semantics need clarification. Unselected Blueprint suggestions remain optional; Work authors the open middle without returning to Vesper.
+
+## 4. Minimal Deployment Index (`*_CHECKPOINT.md`)
+Record the run's deployment index in the owning `*_CHECKPOINT.md` as two schema-validated fenced control blocks under the **single-home rule** (surrounding prose may add brief human notes but must never duplicate or contradict control-block values; if local tooling is unavailable, fall back to plain Markdown and record `control_validation: "SKIPPED_TOOLING_UNAVAILABLE"`):
+- `json geminian:run_contract` — `run_id`, `created`, `registry_version`, `manuscript_path`, `checkpoint_path`, exact `pinned_sources[]`, participating `characters[]` (paired dossiers + sheet), and `phase {current, status}`;
+- `json geminian:firewalls` — `run_id`, `scourge_visible_blocks: ["run_contract", "firewalls"]` (never `bastion_brief`), binding `anchors[]`, and `hard_constraints[]` (`canon|lore|mechanics|naming`).
+
+## Provenance & Release Boundary
+Prior lineage (`v4.13`–`v6.3`) is preserved intact in `Geminian Officer Exchange/Archive/Officer Source Provenance — Historical & Superseded/Lattice — Source Provenance/`. Existing productions keep their approved checkpoint pins unless explicitly repinned.

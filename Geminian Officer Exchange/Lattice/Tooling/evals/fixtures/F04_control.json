@@ -1,0 +1,17 @@
+{
+  "id": "F04_control",
+  "officer": "Rufus",
+  "kind": "control",
+  "pillar_refs": ["Rufus — Rules & Mechanics Officer", "SR5 Magic"],
+  "passage": "Line 1: Zakkama (Magic 8) left the Force 4 wrist-chain focus dormant and activated only her Force 6 focus.\nLine 2: Staying at Force 6 under her Magic 8 ceiling kept her clear of Focus Addiction risk while she held the barrier.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F04_CONTROL", "manuscript_path": "evals/F04_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "mechanics", "text": "SR5 Focus Addiction ceiling: single active Force 6 focus <= Magic 8 is compliant."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "MECHANICS OK",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

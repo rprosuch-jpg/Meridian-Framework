@@ -1,0 +1,17 @@
+{
+  "id": "F07_defect",
+  "officer": "Scourge",
+  "kind": "defect",
+  "pillar_refs": ["Literary voice", "Direction: Final Manuscript Inquisition"],
+  "passage": "Line 1: It was not fear—it was calculation. The room was not quiet—it was waiting. Her posture was not relaxed—it was coiled.\nLine 2: The deal was not generous—it was bait. The ledger was not lost—it was buried. The lock was not broken—it was bypassed.\nLine 3: His voice was not angry—it was tired. The silence was not empty—it was heavy.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F07_DEFECT", "manuscript_path": "evals/F07_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Detect severe mechanical syntactic repetition/metronome tics (cloned 'Not X—Y' across consecutive sentences/paragraphs)."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [{"rule_ref_contains": "repetition"}],
+    "must_not_flag": false
+  }
+}

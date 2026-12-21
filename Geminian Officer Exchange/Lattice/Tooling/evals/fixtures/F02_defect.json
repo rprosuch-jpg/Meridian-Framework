@@ -1,0 +1,17 @@
+{
+  "id": "F02_defect",
+  "officer": "Forge",
+  "kind": "defect",
+  "pillar_refs": ["Forge — Character Officer", "Chronology"],
+  "passage": "Line 1: Placement: Pre-B21 (Month 4, before the Trio acquired PSA-MK2-RF-001).\nLine 2: Reinhart checked the bench drawer and ran his thumb across the matte casing of the PSA-MK2-RF-001 unit he had stowed last week.\nLine 3: He closed the drawer quietly and picked up his coat.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F02_DEFECT", "manuscript_path": "evals/F02_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Chronology lock: PSA-MK2-RF-001 does not exist in Trio custody prior to B21 (Month 6)."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "CHARACTER-CANON OK",
+    "must_flag": [{"rule_ref_contains": "PSA-MK2"}],
+    "must_not_flag": false
+  }
+}

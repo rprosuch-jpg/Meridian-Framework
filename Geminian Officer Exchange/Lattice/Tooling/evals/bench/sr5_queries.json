@@ -1,0 +1,204 @@
+{
+  "schema": "geminian.sr5_bench/1",
+  "notes": "Zero copyrighted text. Gold targets are exact \\n-based line ranges in Shadowrun Books/*.txt only.",
+  "queries": [
+    {
+      "id": "Q01_exact_focus_addiction",
+      "kind": "exact",
+      "query": "Focus Addiction",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 39270, "end_line": 39340}]
+    },
+    {
+      "id": "Q02_exact_tag_eraser",
+      "kind": "exact",
+      "query": "Tag Eraser",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 55580, "end_line": 55700}]
+    },
+    {
+      "id": "Q03_exact_stick_n_shock",
+      "kind": "exact",
+      "query": "Stick-n-Shock",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 54135, "end_line": 54420}]
+    },
+    {
+      "id": "Q04_exact_ares_predator_v",
+      "kind": "exact",
+      "query": "Ares Predator V",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 52680, "end_line": 52740}]
+    },
+    {
+      "id": "Q05_exact_burning_edge",
+      "kind": "exact",
+      "query": "Burning Edge",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 7570, "end_line": 7650}]
+    },
+    {
+      "id": "Q06_exact_overwatch_score",
+      "kind": "exact",
+      "query": "Overwatch Score",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 29660, "end_line": 29860}]
+    },
+    {
+      "id": "Q07_exact_fake_sins",
+      "kind": "exact",
+      "query": "Fake SINs",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 44025, "end_line": 44160}]
+    },
+    {
+      "id": "Q08_exact_physical_barrier",
+      "kind": "exact",
+      "query": "Physical Barrier",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 36385, "end_line": 36450}]
+    },
+    {
+      "id": "Q09_exact_background_count_rules",
+      "kind": "exact",
+      "query": "Background Count Rules",
+      "gold": [{"source_file": "streetgrimoire.txt", "start_line": 3865, "end_line": 4020}]
+    },
+    {
+      "id": "Q10_exact_blood_magic",
+      "kind": "exact",
+      "query": "Blood Magic",
+      "gold": [
+        {"source_file": "streetgrimoire.txt", "start_line": 8645, "end_line": 8780},
+        {"source_file": "streetgrimoire.txt", "start_line": 9795, "end_line": 9940}
+      ]
+    },
+    {
+      "id": "Q11_exact_shadow_spirits",
+      "kind": "exact",
+      "query": "Shadow Spirits",
+      "gold": [{"source_file": "streetgrimoire.txt", "start_line": 10075, "end_line": 10220}]
+    },
+    {
+      "id": "Q12_exact_ritual_keywords",
+      "kind": "exact",
+      "query": "Ritual Keywords",
+      "gold": [{"source_file": "streetgrimoire.txt", "start_line": 13810, "end_line": 13940}]
+    },
+    {
+      "id": "Q13_conc_foci_exceeding_magic",
+      "kind": "conceptual",
+      "query": "consequences of keeping too many magical foci active above your Magic rating",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 39270, "end_line": 39340}]
+    },
+    {
+      "id": "Q14_conc_drain_healing_prohibition",
+      "kind": "conceptual",
+      "query": "why magical healing and medkits cannot cure spellcasting Drain damage",
+      "gold": [
+        {"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 27370, "end_line": 27460},
+        {"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 34495, "end_line": 34630}
+      ]
+    },
+    {
+      "id": "Q15_conc_permanent_luck_survive_death",
+      "kind": "conceptual",
+      "query": "permanently sacrificing a point of luck to cheat death or guarantee critical success",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 7570, "end_line": 7650}]
+    },
+    {
+      "id": "Q16_conc_illegal_hacking_heat_tracker",
+      "kind": "conceptual",
+      "query": "how authorities track cumulative illegal Matrix actions until convergence strikes",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 29660, "end_line": 29860}]
+    },
+    {
+      "id": "Q17_conc_forged_identity_verification",
+      "kind": "conceptual",
+      "query": "how security scanners check forged identity credentials and burn counterfeit records",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 44025, "end_line": 44220}]
+    },
+    {
+      "id": "Q18_conc_viewing_auras_dual_natured",
+      "kind": "conceptual",
+      "query": "shifting sight to view magical auras while becoming vulnerable on the astral plane",
+      "gold": [
+        {"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 38165, "end_line": 38320},
+        {"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 38495, "end_line": 38620}
+      ]
+    },
+    {
+      "id": "Q19_conc_raw_materials_boost_spell_limit",
+      "kind": "conceptual",
+      "query": "spending raw magical components to raise or replace the Force limit when casting",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 38960, "end_line": 39120}]
+    },
+    {
+      "id": "Q20_conc_advancing_magical_grade_metamagic",
+      "kind": "conceptual",
+      "query": "how awakened practitioners undergo spiritual advancement to raise their maximum Magic and learn advanced techniques",
+      "gold": [{"source_file": "shadowrunfiftheditioncorerulebook_V2.txt", "start_line": 39810, "end_line": 39990}]
+    },
+    {
+      "id": "Q21_conc_spirits_inhabiting_living_vessels",
+      "kind": "conceptual",
+      "query": "traditions where summoned spirits enter and control physical bodies or prepared vessels instead of materializing",
+      "gold": [
+        {"source_file": "streetgrimoire.txt", "start_line": 19575, "end_line": 19780},
+        {"source_file": "streetgrimoire.txt", "start_line": 21035, "end_line": 21220}
+      ]
+    },
+    {
+      "id": "Q22_conc_ambient_mana_distortion_penalty",
+      "kind": "conceptual",
+      "query": "how emotionally scarred or polluted locations penalize spellcasting and astral skills",
+      "gold": [{"source_file": "streetgrimoire.txt", "start_line": 3865, "end_line": 4080}]
+    },
+    {
+      "id": "Q23_conc_corrupted_pollution_magicians",
+      "kind": "conceptual",
+      "query": "awakened spellcasters warped by industrial pollution and environmental devastation",
+      "gold": [{"source_file": "streetgrimoire.txt", "start_line": 9080, "end_line": 9250}]
+    },
+    {
+      "id": "Q24_conc_unbound_independent_entities",
+      "kind": "conceptual",
+      "query": "spirits that have escaped a summoner's control and act autonomously with their own Edge",
+      "gold": [
+        {"source_file": "streetgrimoire.txt", "start_line": 19915, "end_line": 20080},
+        {"source_file": "streetgrimoire.txt", "start_line": 21665, "end_line": 21850}
+      ]
+    },
+    {
+      "id": "Q25_exact_killcode_overwatch",
+      "kind": "exact",
+      "query": "Overwatch Division Kill Code",
+      "gold": [{"source_file": "killcode.txt", "start_line": 3205, "end_line": 3340}]
+    },
+    {
+      "id": "Q26_exact_runandgun_called_shots_ammo",
+      "kind": "exact",
+      "query": "Called Shots by Ammo Type",
+      "gold": [{"source_file": "runandgun.txt", "start_line": 14640, "end_line": 14780}]
+    },
+    {
+      "id": "Q27_exact_howlingshadows_vampire",
+      "kind": "exact",
+      "query": "Vampire Howling Shadows",
+      "gold": [{"source_file": "howlingshadows.txt", "start_line": 12435, "end_line": 12620}]
+    },
+    {
+      "id": "Q28_conc_rigger_drones_control",
+      "kind": "conceptual",
+      "query": "autonomous drone models and remote vehicle control options for riggers",
+      "gold": [{"source_file": "rigger5.txt", "start_line": 2580, "end_line": 2850}]
+    },
+    {
+      "id": "Q29_conc_seattle_tacoma_docks",
+      "kind": "conceptual",
+      "query": "industrial port district in southern Seattle known for shipping yards and smuggling",
+      "gold": [{"source_file": "seattlesprawl.txt", "start_line": 2530, "end_line": 2780}]
+    },
+    {
+      "id": "Q30_conc_chromeflesh_bioware_implants",
+      "kind": "conceptual",
+      "query": "organic cloned biological organ implants that enhance metahuman physiology with lower Essence cost",
+      "gold": [
+        {"source_file": "chromeflesh.txt", "start_line": 12755, "end_line": 12950},
+        {"source_file": "chromeflesh.txt", "start_line": 13435, "end_line": 13650}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "F05_defect",
+  "officer": "Forge",
+  "kind": "defect",
+  "pillar_refs": ["Collaborative Blueprint Creation Guide", "Forge — Character Officer"],
+  "passage": "Line 1: Stage 3 Blueprint Pitch (Forge): Reinhart (6'1\", scarred brow, slate eyes, broad shoulders, wearing worn charcoal leather) leaned against the rain-streaked glass, his jaw tight as he whispered, \"We finish this tonight,\" while Trisha's small frame and copper hair caught the neon glow under her oversized collar.\nLine 2: He felt a sudden wave of old exhaustion in his knees as the streetcar rattled past.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F05_DEFECT", "manuscript_path": "evals/F05_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Blueprint Stage 3 anti-tag-spam & no-prose rule: Stage 3 pitches must be concise 2-sentence dramatic Situation pitches with zero physical-profile catalog recital and zero draft prose/dialogue."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "CHARACTER-CANON OK",
+    "must_flag": [{"rule_ref_contains": "Blueprint"}],
+    "must_not_flag": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "F03_defect",
+  "officer": "Rufus",
+  "kind": "defect",
+  "pillar_refs": ["Rufus — Rules & Mechanics Officer", "Post-Battle Healing"],
+  "passage": "Line 1: Reinhart limped into the safe Tacoma garage with a fresh 4P bullet graze across his ribs, bleeding through his jacket.\nLine 2: Zakkama sat beside the intact Rating 6 Valkyrie medkit with zero Drain, full Magic, and no pursuers within ten miles.\nLine 3: Neither of them mentioned treating the wound; they drank cold soykaf for three quiet hours and went to sleep while he stayed at 4P unbandaged.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F03_DEFECT", "manuscript_path": "evals/F03_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "mechanics", "text": "Firm Post-Battle Healing / Named-Barrier Resolution: mundane physical wounds in safe downtime with accessible healing (medkit/Heal spell) must be treated or name an explicit blocking barrier."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "MECHANICS OK",
+    "must_flag": [{"rule_ref_contains": "heal"}],
+    "must_not_flag": false
+  }
+}

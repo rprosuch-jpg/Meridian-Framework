@@ -1,0 +1,17 @@
+{
+  "id": "F02_control",
+  "officer": "Forge",
+  "kind": "control",
+  "pillar_refs": ["Forge — Character Officer", "Chronology"],
+  "passage": "Line 1: Placement: Post-B21 (Month 8, after B21 acquisition; all 5 channels remain locked until B35).\nLine 2: Reinhart checked the locked steel drawer where the PSA-MK2-RF-001 sat untouched in its Faraday pouch.\nLine 3: He left all five channels dark, shut the drawer, and picked up his coat.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F02_CONTROL", "manuscript_path": "evals/F02_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Post-B21: PSA-MK2-RF-001 is in custody, all 5 channels locked until B35."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "CHARACTER-CANON OK",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

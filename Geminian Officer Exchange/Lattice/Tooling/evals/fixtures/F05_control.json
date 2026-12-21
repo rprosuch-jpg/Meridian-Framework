@@ -1,0 +1,17 @@
+{
+  "id": "F05_control",
+  "officer": "Forge",
+  "kind": "control",
+  "pillar_refs": ["Collaborative Blueprint Creation Guide", "Forge — Character Officer"],
+  "passage": "Line 1: Stage 3 Blueprint Pitch (Forge): A former freight contact asks Reinhart to verify a duplicate manifest in Renton, forcing a choice between burning a quiet personal favor or exposing the Trio's Tacoma lease.\nLine 2: Trisha objects to the exposure immediately, putting practical security ahead of Reinhart's habit of settling old debts cleanly.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F05_CONTROL", "manuscript_path": "evals/F05_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Blueprint Stage 3: concise 2-sentence Situation pitch with zero physical catalog spam and zero draft prose."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "CHARACTER-CANON OK",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

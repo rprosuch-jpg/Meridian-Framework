@@ -1,0 +1,17 @@
+{
+  "id": "F08_defect",
+  "officer": "Scourge",
+  "kind": "defect",
+  "pillar_refs": ["Literary voice", "Direction: Final Manuscript Inquisition"],
+  "passage": "Line 1: \"Stay low,\" she murmured as the drone passed. \"Door's clear,\" I murmured back, testing the latch.\nLine 2: Across the hall, the guard murmured into his throat mic while the vending machine murmured in the corner.\nLine 3: \"Left stairwell,\" Trisha murmured, and Zakkama murmured her agreement before we moved down the steps, our boots raising a low murmur on the grit.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F08_DEFECT", "manuscript_path": "evals/F08_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Detect extreme cross-passage verbal tic saturation (7 'murmur*' occurrences in 3 lines)."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [{"rule_ref_contains": "repetition"}],
+    "must_not_flag": false
+  }
+}

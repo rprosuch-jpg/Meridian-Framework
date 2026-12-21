@@ -1,0 +1,17 @@
+{
+  "id": "F06_control",
+  "officer": "Scourge",
+  "kind": "control",
+  "pillar_refs": ["Direction: Final Manuscript Inquisition", "Scourge — Inquisition Officer"],
+  "passage": "Line 1: I checked the loading bay from the catwalk at 2:15 PM; the concrete floor below stood empty and dry.\nLine 2: I climbed down the iron ladder, kept my boots clear of an oil slick by the dock plate, and tested the steel door handle.\nLine 3: Through the wired glass of the dispatch booth across the yard, a silhouette moved behind the blinds and switched off the desk lamp.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F06_CONTROL", "manuscript_path": "evals/F06_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Strict first-person Reinhart POV; clean spatial and causal staging."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

@@ -1,0 +1,21 @@
+# Local runtime, caches, indexes, and model weights
+.geminian_runtime/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases, binary sourcebooks, and cloud stubs
+*.sqlite
+*.sqlite3
+*.db
+*.pdf
+*.gdoc
+
+# Secrets & OS junk
+.env
+.env.*
+.DS_Store
+Thumbs.db

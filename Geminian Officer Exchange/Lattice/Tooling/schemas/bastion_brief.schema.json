@@ -1,0 +1,107 @@
+{
+  "$defs": {
+    "BastionAssignment": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "movement": {
+          "minLength": 1,
+          "title": "Movement",
+          "type": "string"
+        },
+        "dramatic_force": {
+          "minLength": 1,
+          "title": "Dramatic Force",
+          "type": "string"
+        },
+        "binding_constraint": {
+          "minLength": 1,
+          "title": "Binding Constraint",
+          "type": "string"
+        },
+        "fulfillment_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fulfillment Note"
+        },
+        "canon_clash_logged": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Canon Clash Logged"
+        }
+      },
+      "required": [
+        "id",
+        "movement",
+        "dramatic_force",
+        "binding_constraint"
+      ],
+      "title": "BastionAssignment",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "geminian.bastion_brief/1",
+      "default": "geminian.bastion_brief/1",
+      "title": "Schema",
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "title": "Run Id",
+      "type": "string"
+    },
+    "manuscript_sha256": {
+      "title": "Manuscript Sha256",
+      "type": "string"
+    },
+    "arc_diagnosis": {
+      "minLength": 1,
+      "title": "Arc Diagnosis",
+      "type": "string"
+    },
+    "preserve_anchors": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Preserve Anchors",
+      "type": "array"
+    },
+    "assignments": {
+      "items": {
+        "$ref": "#/$defs/BastionAssignment"
+      },
+      "minItems": 1,
+      "title": "Assignments",
+      "type": "array"
+    }
+  },
+  "required": [
+    "run_id",
+    "manuscript_sha256",
+    "arc_diagnosis",
+    "assignments"
+  ],
+  "title": "BastionBrief",
+  "type": "object"
+}

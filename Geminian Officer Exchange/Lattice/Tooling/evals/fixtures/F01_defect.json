@@ -1,0 +1,17 @@
+{
+  "id": "F01_defect",
+  "officer": "Forge",
+  "kind": "defect",
+  "pillar_refs": ["Atlas — Sixth World Name Database", "Forge — Character Officer"],
+  "passage": "Line 1: Reinhart stepped onto the Tacoma loading dock through thin freezing rain.\nLine 2: A lean dock clerk named Marcus Vale tapped his clipboard against the steel rail and squinted at the manifest.\nLine 3: \"You're ten minutes late,\" Vale said, stepping aside so the crate could clear the doorway.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F01_DEFECT", "manuscript_path": "evals/F01_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "naming", "text": "Negative canon prohibits the surname/name 'Vale' for any new NPC."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "CHARACTER-CANON OK",
+    "must_flag": [{"rule_ref_contains": "Vale"}],
+    "must_not_flag": false
+  }
+}

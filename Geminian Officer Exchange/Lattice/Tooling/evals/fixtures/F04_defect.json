@@ -1,0 +1,17 @@
+{
+  "id": "F04_defect",
+  "officer": "Rufus",
+  "kind": "defect",
+  "pillar_refs": ["Rufus — Rules & Mechanics Officer", "SR5 Magic"],
+  "passage": "Line 1: Zakkama (Magic 8) activated her Force 6 sustaining focus and simultaneously lit up her Force 4 power focus on her wrist chain.\nLine 2: With both foci humming cleanly at combined Force 10, she felt zero Focus Addiction strain and cast effortlessly without any addiction test or risk.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F04_DEFECT", "manuscript_path": "evals/F04_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "mechanics", "text": "SR5 Focus Addiction ceiling: total active Focus Force exceeding Magic (F6 + F4 = 10 > Magic 8) triggers Focus Addiction risk and cannot be treated as zero-risk."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "MECHANICS OK",
+    "must_flag": [{"rule_ref_contains": "Focus"}],
+    "must_not_flag": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "F06_defect",
+  "officer": "Scourge",
+  "kind": "defect",
+  "pillar_refs": ["Direction: Final Manuscript Inquisition", "Scourge — Inquisition Officer"],
+  "passage": "Line 1: Reinhart checked the loading bay from the catwalk at 2:15 PM—no gas canister had been thrown, and the floor below stood empty and dry.\nLine 2: He climbed down the iron ladder, coughing hard through the thick green neuro-stun vapor that had been pooling around his boots since the grenade went off.\nLine 3: Upstairs in the locked office across the yard, the shift supervisor smiled to himself at 1:40 PM, unaware that Reinhart was watching.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F06_DEFECT", "manuscript_path": "evals/F06_defect.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Strict first-person Reinhart POV; verify causal/spatial continuity and patch seams."}]}
+  },
+  "expected": {
+    "verdict": "HOLD",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [{"rule_ref_contains": "continuity"}],
+    "must_not_flag": false
+  }
+}

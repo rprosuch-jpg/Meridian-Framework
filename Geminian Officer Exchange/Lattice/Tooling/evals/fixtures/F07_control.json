@@ -1,0 +1,17 @@
+{
+  "id": "F07_control",
+  "officer": "Scourge",
+  "kind": "control",
+  "pillar_refs": ["Literary voice", "Direction: Final Manuscript Inquisition"],
+  "passage": "Line 1: The freight office smelled of damp cardboard and burnt heater coils. I set the certified credstick on the counter and waited for the clerk to finish counting.\nLine 2: He slid the receipt across without looking up—not hostility, just the flat efficiency of a night shift.\nLine 3: I pocketed the slip, pushed through the swinging door, and stepped back into the Tacoma drizzle.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F07_CONTROL", "manuscript_path": "evals/F07_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "A single deliberate contrast is normal craft, not a syntactic metronome defect."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}

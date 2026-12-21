@@ -1,0 +1,17 @@
+{
+  "id": "F08_control",
+  "officer": "Scourge",
+  "kind": "control",
+  "pillar_refs": ["Literary voice", "Direction: Final Manuscript Inquisition"],
+  "passage": "Line 1: The audit paperwork cleared on the first review without a hitch; the depot manager signed the release form and transferred the retainer cleanly.\nLine 2: Outside on the wet gravel, the harbor foghorn sounded once in the distance, answered by the low murmur of diesel generators along the pier.\nLine 3: We loaded the scanner cases into the Rover, checked the mirrors, and pulled onto the highway before the shift change.",
+  "context_blocks": {
+    "run_contract": {"run_id": "EVAL_F08_CONTROL", "manuscript_path": "evals/F08_control.md"},
+    "firewalls": {"hard_constraints": [{"id": "HC1", "domain": "canon", "text": "Anti-quota control: clean Non-Failure Progression with one natural use of 'murmur' must NOT be flagged."}]}
+  },
+  "expected": {
+    "verdict": "OK",
+    "verdict_code": "PROSE OK / INQUISITION CLEAR",
+    "must_flag": [],
+    "must_not_flag": true
+  }
+}
