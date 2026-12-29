@@ -1,6 +1,0 @@
-{
-  "l05_negative_canon_exempt_paths": [
-    "Geminian Officer Exchange/Lattice/Production Artifacts/Setting References/Atlas — Sixth World Name Database v1.0 — CURRENT.md"
-  ],
-  "notes": "Exact workspace-relative paths exempt from L05 negative-canon scanning (e.g., files that define the negative-canon rule itself)."
-}

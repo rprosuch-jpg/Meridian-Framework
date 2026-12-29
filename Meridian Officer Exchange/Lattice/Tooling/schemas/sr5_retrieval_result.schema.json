@@ -1,0 +1,181 @@
+{
+  "$defs": {
+    "SR5Hit": {
+      "additionalProperties": false,
+      "properties": {
+        "chunk_id": {
+          "minLength": 1,
+          "title": "Chunk Id",
+          "type": "string"
+        },
+        "source_file": {
+          "minLength": 1,
+          "title": "Source File",
+          "type": "string"
+        },
+        "book_title": {
+          "minLength": 1,
+          "title": "Book Title",
+          "type": "string"
+        },
+        "chapter": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Chapter"
+        },
+        "section_heading": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section Heading"
+        },
+        "pdf_page": {
+          "minimum": 1,
+          "title": "Pdf Page",
+          "type": "integer"
+        },
+        "printed_page_hint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Printed Page Hint"
+        },
+        "start_line": {
+          "minimum": 1,
+          "title": "Start Line",
+          "type": "integer"
+        },
+        "end_line": {
+          "minimum": 1,
+          "title": "End Line",
+          "type": "integer"
+        },
+        "score_rrf": {
+          "title": "Score Rrf",
+          "type": "number"
+        },
+        "content_type": {
+          "enum": [
+            "rules_mechanic",
+            "gear_table",
+            "spell_power",
+            "lore",
+            "fiction_sidebar",
+            "toc",
+            "index",
+            "glossary",
+            "other"
+          ],
+          "title": "Content Type",
+          "type": "string"
+        },
+        "spoiler_gm": {
+          "title": "Spoiler Gm",
+          "type": "boolean"
+        },
+        "conditional_canon": {
+          "title": "Conditional Canon",
+          "type": "boolean"
+        },
+        "evidence_label": {
+          "const": "UNVERIFIED_LOCATOR",
+          "default": "UNVERIFIED_LOCATOR",
+          "title": "Evidence Label",
+          "type": "string"
+        },
+        "excerpt": {
+          "maxLength": 400,
+          "title": "Excerpt",
+          "type": "string"
+        }
+      },
+      "required": [
+        "chunk_id",
+        "source_file",
+        "book_title",
+        "pdf_page",
+        "start_line",
+        "end_line",
+        "score_rrf",
+        "content_type",
+        "spoiler_gm",
+        "conditional_canon",
+        "excerpt"
+      ],
+      "title": "SR5Hit",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "meridian.sr5_retrieval_result/1",
+      "default": "meridian.sr5_retrieval_result/1",
+      "title": "Schema",
+      "type": "string"
+    },
+    "query": {
+      "minLength": 1,
+      "title": "Query",
+      "type": "string"
+    },
+    "mode": {
+      "enum": [
+        "hybrid",
+        "lexical",
+        "semantic"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "filters_applied": {
+      "additionalProperties": true,
+      "title": "Filters Applied",
+      "type": "object"
+    },
+    "index_version": {
+      "minLength": 1,
+      "title": "Index Version",
+      "type": "string"
+    },
+    "embed_model": {
+      "minLength": 1,
+      "title": "Embed Model",
+      "type": "string"
+    },
+    "hits": {
+      "items": {
+        "$ref": "#/$defs/SR5Hit"
+      },
+      "title": "Hits",
+      "type": "array"
+    }
+  },
+  "required": [
+    "query",
+    "mode",
+    "index_version",
+    "embed_model"
+  ],
+  "title": "SR5RetrievalResult",
+  "type": "object"
+}

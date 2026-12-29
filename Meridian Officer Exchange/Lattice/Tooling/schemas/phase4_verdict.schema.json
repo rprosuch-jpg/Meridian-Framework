@@ -1,0 +1,286 @@
+{
+  "$defs": {
+    "BlockingCharge": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "Fatal",
+            "Major"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "lines": {
+          "$ref": "#/$defs/LineRange"
+        },
+        "rule_ref": {
+          "minLength": 1,
+          "title": "Rule Ref",
+          "type": "string"
+        },
+        "evidence_quote": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Evidence Quote",
+          "type": "string"
+        },
+        "defect": {
+          "minLength": 1,
+          "title": "Defect",
+          "type": "string"
+        },
+        "required_fix_constraint": {
+          "minLength": 1,
+          "title": "Required Fix Constraint",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "severity",
+        "lines",
+        "rule_ref",
+        "evidence_quote",
+        "defect",
+        "required_fix_constraint"
+      ],
+      "title": "BlockingCharge",
+      "type": "object"
+    },
+    "CandidateDelta": {
+      "additionalProperties": false,
+      "properties": {
+        "character": {
+          "description": "Character name (Forge/Rufus) or durable place / project world entity name (Atlas).",
+          "minLength": 1,
+          "title": "Character",
+          "type": "string"
+        },
+        "unchanged_state": {
+          "title": "Unchanged State",
+          "type": "boolean"
+        },
+        "target_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required when unchanged_state=false (null when unchanged_state=true). Forge/Rufus must target 'Meridian — Characters/'; Atlas must target 'Meridian — Artifact Storage/' (excluding archive subfolders and immutable published baselines).",
+          "title": "Target Path"
+        },
+        "target_section": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required non-empty target heading/section span(s) when unchanged_state=false.",
+          "title": "Target Section"
+        },
+        "delta_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required closed officer enum when unchanged_state=false: Forge (narrative_update|established_shift|open_discovery|guardrail_update), Rufus (capability_advancement|asset_and_ware|resource_and_condition|frontier_update), Atlas (place_state_update|tied_npc_update|world_pressure_and_discovery|world_guardrail_update).",
+          "title": "Delta Type"
+        },
+        "proposed_delta": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required self-contained Phase 5 edit payload when unchanged_state=false (null when unchanged_state=true).",
+          "title": "Proposed Delta"
+        },
+        "tag_transition": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "ESTABLISHED_REWRITE",
+                "OPEN_TO_ESTABLISHED",
+                "OPEN_SHARPENED",
+                "NEW_GUARDRAIL",
+                "LOCKED_ESCALATION"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Required for Forge and Atlas when unchanged_state=false; must be null for Rufus.",
+          "title": "Tag Transition"
+        },
+        "source_lines": {
+          "items": {
+            "$ref": "#/$defs/LineRange"
+          },
+          "title": "Source Lines",
+          "type": "array"
+        },
+        "conflict_flag": {
+          "default": false,
+          "title": "Conflict Flag",
+          "type": "boolean"
+        },
+        "escalation_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Escalation Reason"
+        }
+      },
+      "required": [
+        "character",
+        "unchanged_state"
+      ],
+      "title": "CandidateDelta",
+      "type": "object"
+    },
+    "LineRange": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 1,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "minimum": 1,
+          "title": "End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "LineRange",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "meridian.phase4_verdict/1",
+      "default": "meridian.phase4_verdict/1",
+      "title": "Schema",
+      "type": "string"
+    },
+    "run_id": {
+      "minLength": 1,
+      "title": "Run Id",
+      "type": "string"
+    },
+    "round": {
+      "minimum": 1,
+      "title": "Round",
+      "type": "integer"
+    },
+    "specialist": {
+      "enum": [
+        "Forge",
+        "Atlas",
+        "Rufus",
+        "Scourge",
+        "Virgil"
+      ],
+      "title": "Specialist",
+      "type": "string"
+    },
+    "manuscript_path": {
+      "title": "Manuscript Path",
+      "type": "string"
+    },
+    "manuscript_sha256": {
+      "title": "Manuscript Sha256",
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "OK",
+        "HOLD"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "verdict_code": {
+      "enum": [
+        "CHARACTER-CANON OK",
+        "LORE OK",
+        "MECHANICS OK",
+        "PROSE OK / INQUISITION CLEAR",
+        "MACRO OK"
+      ],
+      "title": "Verdict Code",
+      "type": "string"
+    },
+    "blocking_charges": {
+      "items": {
+        "$ref": "#/$defs/BlockingCharge"
+      },
+      "title": "Blocking Charges",
+      "type": "array"
+    },
+    "modified_scenes_checked": {
+      "items": {
+        "$ref": "#/$defs/LineRange"
+      },
+      "title": "Modified Scenes Checked",
+      "type": "array"
+    },
+    "candidate_deltas": {
+      "items": {
+        "$ref": "#/$defs/CandidateDelta"
+      },
+      "title": "Candidate Deltas",
+      "type": "array"
+    }
+  },
+  "required": [
+    "run_id",
+    "round",
+    "specialist",
+    "manuscript_path",
+    "manuscript_sha256",
+    "verdict",
+    "verdict_code"
+  ],
+  "title": "Phase4Verdict",
+  "type": "object"
+}

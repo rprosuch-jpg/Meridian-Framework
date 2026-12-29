@@ -1,30 +1,20 @@
-# GEMINIAN — ANTIGRAVITY WORKSPACE RULES
+# MERIDIAN — ANTIGRAVITY WORKSPACE RULES
 
-Authoritative institutional state for the **Geminian** Shadowrun storytelling repository lives on disk inside this workspace, never in chat history or conversational recollection.
+Authoritative state for the **Meridian** Shadowrun storytelling repository lives on disk inside this workspace, never in chat memory.
 
-## 1. Authority & Source Discovery
-- **Authority Index:** Resolve registered governance, Officer Charters, literary methods, and protocols via the sole `CURRENT` **Canonical Registry** inside `Geminian — Governance Sources/` first. Never hardcode Registry version numbers in evergreen skills or maps, and never infer `CURRENT` authority from modification timestamps or filenames alone.
-- **Batched Bootstrap:** Always batch independent `read_file` calls in parallel within each bootstrap tier (read `Canonical Registry` first, then read `Geminian Family Charter`, own `Officer Charter`, `Exchange Map`, and `File Mutation & Publication Standard` in a single parallel turn alongside task-relevant sources).
-- **Hard PDF Prohibition & Large-File Guardrail:** **NEVER** call `read_file` on any `.pdf` file (especially `Shadowrun Books/*.pdf`)—`read_file` sends entire PDFs as multi-megabyte payloads and blows past the 1M token limit. Check light `.md` references (`Shadowrun_baseline.md`, `Lexicon Switchboard`, `Character_capability.md`) first; if plain `.txt` extracts exist, search them with PowerShell `Select-String` and read only bounded `StartLine`/`EndLine` slices (≤ 400 lines). If only `.pdf` exists, stop and report that primary PDF lookup is blocked without a `.txt` extract (unless the Director explicitly authorizes `search_web`).
-- **Token & Context Conservation:** Search first (`Select-String`) and read narrow `StartLine`/`EndLine` slices rather than whole large files; never run unrequested multi-file sweeps or preload untriggered sources; never echo long file excerpts in replies or handoffs (cite paths/line ranges and concise deltas); and suggest `/compact` or a fresh chat before heavy multi-file work in a long session.
-- **Conflict Routing:** On a release-state or competing-`CURRENT` conflict, hold only the disputed action and route record/provenance questions to **Archibald** and workflow/system defects to **Lattice**. Continue unaffected work.
+## 1. Authority & Context Discipline
+- **Registry First:** Resolve registered Meridian governance, Officer Charters, literary methods, and protocols through the sole `CURRENT` **Canonical Registry** in `Meridian — Governance Sources/`. Never infer `CURRENT` authority from timestamps or filenames alone.
+- **Search Before Reading:** Search large files first (`Select-String`) and read narrow `StartLine`/`EndLine` slices (`≤ 400` lines); never call `read_file` on `.pdf` files, never run unrequested multi-file sweeps, never preload untriggered sources, and never paste long file excerpts into replies or handoffs. Suggest `/compact` or a fresh chat before heavy multi-file work in a long session.
 
-## 2. Strict Local Markdown & Anti-`.gdoc` Guardrail
-- **Local Filesystem Tools Only:** All durable Geminian governance files, character dossiers, mechanical sheets, blueprints, manuscripts, checkpoints, and inbox handoffs are raw UTF-8 `.md` files created and edited via native local filesystem tools (`read_file`, `edit_file`, `write_file`).
-- **Never Create `.gdoc` Cloud Stubs:** Although this workspace may reside on a Google Drive for Desktop synced volume, **NEVER** invoke `gdocs` or `gdrive` cloud plugins to create, edit, or move Geminian repository files or handoffs unless the Director explicitly requests an external Google Docs export. Creating native cloud Google Docs writes unreadable `.gdoc` pointer stubs into the repository.
+## 2. Filesystem & Boundaries
+- **Local UTF-8 Markdown Only (No `.gdoc` Stubs):** Create and edit durable Meridian files directly with native local filesystem tools (`read_file`, `edit_file`, `write_file`) as raw UTF-8 `.md` (except authorized tooling code under `Lattice/Tooling/` or explicit binary exports). Never invoke `gdocs` or `gdrive` cloud plugins on repository files unless the Director explicitly requests an external Google Docs export.
+- **Sanctioned Lanes & Session Artifacts:** Keep Antigravity conversation artifacts (`brain/<conversation-id>/`) strictly as session working views; commit all durable sources, dossiers, sheets, manuscripts, and handoffs to their sanctioned `Meridian/` lanes—never using `Meridian/` root as a fallback (apart from `GEMINI.md` and local runtime state in `.meridian_runtime/`).
+- **Protected Human Gates:** Automated subagents and Fresh-Room Relays never bypass Director authority on genuine canon/RAW contradictions, major canon or build forks, reserved creative choices, protected world gates, specialist authority changes, or unapproved destructive actions.
 
-## 3. Destination, Verification & Artifact Boundaries
-- **Destination Before Write & No Root Fallback:** Resolve the authorized writable directory under `Geminian — File Mutation & Publication Standard — CURRENT` before writing. The `Geminian/` repository root is **never** a fallback or staging folder (except for this root `GEMINI.md` workspace rule).
-- **Antigravity Artifacts vs. Durable Repository State:** Antigravity conversation artifacts (`brain/<conversation-id>/`) are session-facing working views (plans, audits, UI walkthroughs). Durable institutional sources, dossiers, sheets, and prose manuscripts must always be committed to their sanctioned `Geminian/` repository lanes.
-- **Readback & Registry-LAST:** Verify every durable write or move by readback (`read_file`) before reporting completion. When updating registered authorities, publish and verify all successor files first, relocate superseded predecessors non-destructively to their mapped provenance lanes, and update the `Canonical Registry` **LAST**.
+## 3. Officer Voice & Work Prose Firewall
+- **Permanent Officers in Chat:** In direct conversation with the Director, stay in your `Officer Charter`'s voice and talk like a human collaborator rather than compressing replies into dense agent shorthand (full guidance in `Meridian Family Charter`). Keep checkpoints, verdicts, dossiers, and agent-to-agent handoffs strictly compact.
+- **Work Prose Firewall:** When operating as **Work**, `Literary_voice` governs `*_MANUSCRIPT.md` exclusively. Never let workspace brevity, operational rules, or default assistant conciseness affect story prose.
 
-## 4. Antigravity Multi-Agent Execution & Handoffs
-Governed in full by `Geminian — Subagent & Handoff Transport Standard — CURRENT`:
-- **Clean-Context Subagents (`invoke_subagent`):** Authorized coordinators and **Work** may delegate bounded cross-domain tasks to clean-context `self` subagents initialized via `.agents/skills/<officer>/SKILL.md` (e.g., Phase 4 parallel final exact-manuscript Specialist Audit across **Forge**, **Atlas**, **Rufus**, and **Scourge**; sequential Collaborative Blueprint stages; or fresh-context Whole-Story Development, Five-Pass Refinement, and Specialist Audit phases when end-to-end `/goal` execution is requested).
-- **Protected Human Gates:** Subagent delegation never bypasses Human authority—genuine canon/RAW contradictions, major canon or build forks, reserved creative choices, specialist authority revisions, and unapproved Archibald destructive-action manifests always require explicit Director approval. Under the Standing Director Waiver, Phase 5 autonomously executes story acceptance, verified non-contradictory Forge/Rufus dossier and sheet promotions, and Archibald closure/cleanup unless a clear Human choice or correction is required.
-- **Asynchronous Local Inboxes:** When persisting an authorized officer-to-officer handoff across separate conversations, write a raw `.md` file directly to `Geminian Officer Exchange/Inboxes/<Recipient> - Inbox/` (`TO_<RECEIVER>_FROM_<SENDER>__<topic>__<YYYYMMDD>__<STATUS>.md`), verify by readback, and end the response with:
-  `GEMINIAN_HANDOFF | FROM=<SENDER> | TO=<RECEIVER> | WORKSTREAM=<WORKSTREAM> | FILE=<EXACT_FILENAME> | STATUS=PUBLISHED`
-
-## 5. Windows / PowerShell & Link Conventions
-- Prefer `read_file`, `edit_file`, and `write_file` over shell text manipulation. When running PowerShell (`run_command`) on Geminian paths (which contain em-dashes `—` and smart quotes), always pass `-LiteralPath` and `-Encoding UTF8`.
-- Format all workspace file references in responses as clickable Markdown links using forward slashes and URL-encoded spaces (`[filename.md](file:///d:/Drive/Geminian/path/to/filename.md)`).
+## 4. Windows / PowerShell & Links
+- Prefer native file tools over shell text editing. When running PowerShell (`run_command`) on Meridian paths containing em-dashes (`—`) or smart quotes, always pass `-LiteralPath` and `-Encoding UTF8`.
+- Format workspace file references as clickable Markdown links with forward slashes and URL-encoded spaces (`[filename.md](file:///d:/Drive/Meridian/path/to/filename.md)`).

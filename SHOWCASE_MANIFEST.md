@@ -1,15 +1,15 @@
-# SHOWCASE MANIFEST — GEMINIAN ARCHITECTURE EXPORT
+# SHOWCASE MANIFEST — MERIDIAN FRAMEWORK ARCHITECTURE EXPORT
 
 - **Snapshot Status:** Non-authoritative GitHub Architecture Showcase
-- **Export Timestamp (UTC):** `2026-12-21T15:45:18Z`
-- **Source Registry:** `Canonical Registry v6.37 — CURRENT.md` (`v6.37`)
-- **Total Exported Source Files:** `119` (+ 4 generated root wrappers: `README.md`, `llms.txt`, `.gitignore`, `SHOWCASE_MANIFEST.md`)
-- **Total Repository Files:** `123`
+- **Export Timestamp (UTC):** `2026-12-29T22:27:45Z`
+- **Source Registry:** `Canonical Registry v6.72 — CURRENT.md` (`v6.72`)
+- **Total Exported Source Files:** `121` (+ 4 generated root wrappers: `README.md`, `llms.txt`, `.gitignore`, `SHOWCASE_MANIFEST.md`)
+- **Total Repository Files:** `125`
 
 ## Explicit Exclusions
 - ``Shadowrun Books/`` (``.pdf`` rulebooks and ``.txt`` extracts — zero copyrighted text)
-- ``.geminian_runtime/`` (``sr5.sqlite``, ONNX models, Python venv, eval outputs, caches)
-- ``Geminian — Characters/``, ``Geminian — Prose/``, ``Geminian Officer Exchange/Inboxes/``, ``Geminian Officer Exchange/Archive/``, ``Geminian Officer Exchange/Production Rooms/``, top-level ``Archive/``
+- ``.meridian_runtime/`` (``sr5.sqlite``, ONNX models, Python venv, eval outputs, caches)
+- ``Meridian — Characters/``, ``Meridian — Prose/``, ``Meridian Officer Exchange/Inboxes/``, ``Meridian Officer Exchange/Archive/``, ``Meridian Officer Exchange/Production Rooms/``, top-level ``Archive/``
 - ``.agents/skills/iris/`` and any external ``Personal Assistant — Local/`` artifacts
 - Creative/domain-specific exclusions: ``Sensuality Voice``, ``Combat Voice``, ``Clara — Adult Presentation Guardrail``, ``Clara — Embodiment Protocol``, ``Clara`` visual/portrait guides, ``Atlas`` Run/Place/Competency guides, ``Shadowrun_baseline.md``, ``Seattle 2075*``, ``Lexicon*``, ``Story_repertoire.md``, ``Atlas — Sixth World Name Database``, ``Character_capability.md``, ``Rufus — Shadowrun Ability-Rating Interpretations``, ``Scourge — Genre Competency Guide/Switchboard``, ``RELEASE PENDING`` drafts
 - Zero ``.gdoc``, ``.pdf``, ``.sqlite``, ``.db``, ``.pyc``, ``SUPERSEDED``, ``ARCHIVE``, or ``DELETE_GDOC`` files
@@ -28,109 +28,111 @@
 - `.agents/skills/virgil/SKILL.md`
 - `.agents/skills/work/SKILL.md`
 - `GEMINI.md`
-- `Geminian — Governance Sources/Canonical Registry v6.37 — CURRENT.md`
-- `Geminian — Governance Sources/Geminian Family Charter v3.10 — CURRENT.md`
-- `Geminian — Governance Sources/Project Topology & Handoff Map v3.7 — CURRENT.md`
-- `Geminian Officer Exchange/Archibald/Active Sources/Archibald — Records Cleanup & Closure Protocol v2.5 — CURRENT.md`
-- `Geminian Officer Exchange/Archibald/Active Sources/Archibald — Records Officer — Officer Charter v2.3 — CURRENT.md`
-- `Geminian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Lore Officer — Officer Charter v2.3 — CURRENT.md`
-- `Geminian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Source Switchboard v1.5 — CURRENT.md`
-- `Geminian Officer Exchange/Bastion/Active Sources/Bastion — Literary Quality & Dramatic Direction Officer — Officer Charter v3.2 — CURRENT.md`
-- `Geminian Officer Exchange/Clara/Active Sources/Clara — Visualization Officer — Officer Charter v2.4 — CURRENT.md`
-- `Geminian Officer Exchange/Compass/Active Sources/Compass — Project Triage & Routing — Officer Charter v2.4 — CURRENT.md`
-- `Geminian Officer Exchange/Forge/Active Sources/Forge — Character Authority Architecture v1.3 — CURRENT.md`
-- `Geminian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Compression Guide v1.0 — CURRENT.md`
-- `Geminian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Creation Guide v1.1 — CURRENT.md`
-- `Geminian Officer Exchange/Forge/Active Sources/Forge — Character Officer — Officer Charter v2.5 — CURRENT.md`
-- `Geminian Officer Exchange/Geminian Officer Exchange — Source Dependency & Handoff Map v8.16 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/Geminian — File Mutation & Publication Standard v3.4 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/Geminian — Subagent & Handoff Transport Standard v4.14 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/LATTICE — Cleanup Candidate Register — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/LATTICE — Geminian Brain Reconstruction Procedure — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/LATTICE — Officer Activation Manual v1.5 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Active Sources/Lattice — Systems Officer — Officer Charter v2.5 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Ritual Banality Avoidance — v1.0 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Tension, Pacing, Setup and Payoff — v1.2 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Direction — Final Manuscript Inquisition — v1.2 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Geminian — Collaborative Blueprint Creation Guide v2.11 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Genre-Adaptive Dramatic Inquisition Doctrine v1.2 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Provisional NPC Disposition Matrix v1.0 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.4 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Literary_voice — v1.8 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.17 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Work — Final Prose Refinement Protocol v3.5 — CURRENT.md`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/bench/sr5_queries.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F01_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F01_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F02_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F02_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F03_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F03_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F04_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F04_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F05_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F05_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F06_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F06_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F07_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F07_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F08_control.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/fixtures/F08_defect.json`
-- `Geminian Officer Exchange/Lattice/Tooling/evals/lint_exemptions.json`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/backfill.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/cli.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/extract.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/hashing.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/profiles.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/registry.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/validate.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/evals/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/evals/cli.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/evals/tier2.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/evals/tier3_canary.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/lint/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/lint/rules.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/lint/runner.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/bastion_brief.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/common.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/firewalls.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/inbox_envelope.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/phase4_verdict.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/phase5_receipt.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/run_contract.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/models/sr5_retrieval.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/paths.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/__init__.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/bench.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/chunker.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/cli.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/corpus_config.json`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/embed.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/search.py`
-- `Geminian Officer Exchange/Lattice/Tooling/geminian_tools/rag/store.py`
-- `Geminian Officer Exchange/Lattice/Tooling/pyproject.toml`
-- `Geminian Officer Exchange/Lattice/Tooling/README.md`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/bastion_brief.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/firewalls.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/inbox_envelope.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/phase4_verdict.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/phase4_verdicts.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/phase5_receipt.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/run_contract.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/schemas/sr5_retrieval_result.schema.json`
-- `Geminian Officer Exchange/Lattice/Tooling/tests/test_ctl.py`
-- `Geminian Officer Exchange/Lattice/Tooling/tests/test_evals.py`
-- `Geminian Officer Exchange/Lattice/Tooling/tests/test_lint.py`
-- `Geminian Officer Exchange/Lattice/Tooling/tests/test_models.py`
-- `Geminian Officer Exchange/Lattice/Tooling/tests/test_rag.py`
-- `Geminian Officer Exchange/Rufus/Active Sources/Rufus — Character-Build Research Procedure v1.3 — CURRENT.md`
-- `Geminian Officer Exchange/Rufus/Active Sources/Rufus — Mechanical Sheet Consolidation Guide v1.0 — CURRENT.md`
-- `Geminian Officer Exchange/Rufus/Active Sources/Rufus — Rules & Mechanics Officer — Officer Charter v1.5 — CURRENT.md`
-- `Geminian Officer Exchange/Scourge/Active Sources/Scourge — Inquisition Officer — Officer Charter v2.7 — CURRENT.md`
-- `Geminian Officer Exchange/Vesper/Active Sources/Vesper — Blueprint Guide v1.0 — CURRENT.md`
-- `Geminian Officer Exchange/Vesper/Active Sources/Vesper — Idea Expansion Officer — Officer Charter v2.23 — CURRENT.md`
-- `Geminian Officer Exchange/Virgil/Active Sources/Virgil — Macro Narrative & Continuity Officer — Officer Charter v2.3 — CURRENT.md`
-- `Geminian Officer Exchange/Virgil/Active Sources/Virgil — Narrative Block Architecture — Reusable Triggered Method v1.0 — CURRENT.md`
+- `Meridian — Governance Sources/Canonical Registry v6.72 — CURRENT.md`
+- `Meridian — Governance Sources/Meridian Family Charter v3.13 — CURRENT.md`
+- `Meridian — Governance Sources/Project Topology & Handoff Map v3.7 — CURRENT.md`
+- `Meridian Officer Exchange/Archibald/Active Sources/Archibald — Records Cleanup & Closure Protocol v3.3 — CURRENT.md`
+- `Meridian Officer Exchange/Archibald/Active Sources/Archibald — Records Officer — Officer Charter v2.4 — CURRENT.md`
+- `Meridian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Lore Officer — Officer Charter v2.6 — CURRENT.md`
+- `Meridian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Source Switchboard v1.5 — CURRENT.md`
+- `Meridian Officer Exchange/Bastion/Active Sources/Bastion — Literary Quality & Dramatic Direction Officer — Officer Charter v3.3 — CURRENT.md`
+- `Meridian Officer Exchange/Clara/Active Sources/Clara — Visualization Officer — Officer Charter v2.5 — CURRENT.md`
+- `Meridian Officer Exchange/Compass/Active Sources/Compass — Project Triage & Routing — Officer Charter v2.5 — CURRENT.md`
+- `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Authority Architecture v1.6 — CURRENT.md`
+- `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Compression Guide v1.0 — CURRENT.md`
+- `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Creation Guide v1.2 — CURRENT.md`
+- `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Officer — Officer Charter v2.8 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Cleanup Candidate Register — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Meridian Brain Reconstruction Procedure — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Officer Activation Manual v1.5 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Lattice — Systems Officer — Officer Charter v2.6 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — File Mutation & Publication Standard v3.6 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — Subagent & Handoff Transport Standard v4.23 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Ritual Banality Avoidance — v1.0 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Tension, Pacing, Setup and Payoff — v1.3 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Direction — Final Manuscript Inquisition — v1.3 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Meridian — Collaborative Blueprint Creation Guide v2.22 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Genre-Adaptive Dramatic Inquisition Doctrine v1.2 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Provisional NPC Disposition Matrix v1.0 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.9 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Literary_voice — v1.91 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.25 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Work — Final Prose Refinement Protocol v3.7 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/bench/sr5_queries.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F01_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F01_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F02_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F02_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F03_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F03_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F04_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F04_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F05_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F05_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F06_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F06_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F07_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F07_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F08_control.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F08_defect.json`
+- `Meridian Officer Exchange/Lattice/Tooling/evals/lint_exemptions.json`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/backfill.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/cli.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/editorial.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/extract.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/hashing.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/profiles.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/registry.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/validate.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/evals/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/evals/cli.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/evals/tier2.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/evals/tier3_canary.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/lint/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/lint/rules.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/lint/runner.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/bastion_brief.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/common.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/firewalls.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/inbox_envelope.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/phase4_verdict.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/phase5_receipt.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/run_contract.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/models/sr5_retrieval.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/paths.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/__init__.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/bench.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/chunker.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/cli.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/corpus_config.json`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/embed.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/search.py`
+- `Meridian Officer Exchange/Lattice/Tooling/meridian_tools/rag/store.py`
+- `Meridian Officer Exchange/Lattice/Tooling/pyproject.toml`
+- `Meridian Officer Exchange/Lattice/Tooling/README.md`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/bastion_brief.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/firewalls.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/inbox_envelope.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/phase4_verdict.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/phase4_verdicts.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/phase5_receipt.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/run_contract.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/schemas/sr5_retrieval_result.schema.json`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_ctl.py`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_editorial.py`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_evals.py`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_lint.py`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_models.py`
+- `Meridian Officer Exchange/Lattice/Tooling/tests/test_rag.py`
+- `Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.20 — CURRENT.md`
+- `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Character-Build Research Procedure v1.4 — CURRENT.md`
+- `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Mechanical Sheet Consolidation Guide v1.1 — CURRENT.md`
+- `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Rules & Mechanics Officer — Officer Charter v1.9 — CURRENT.md`
+- `Meridian Officer Exchange/Scourge/Active Sources/Scourge — Inquisition Officer — Officer Charter v2.8 — CURRENT.md`
+- `Meridian Officer Exchange/Vesper/Active Sources/Vesper — Blueprint Guide v1.0 — CURRENT.md`
+- `Meridian Officer Exchange/Vesper/Active Sources/Vesper — Idea Expansion Officer — Officer Charter v2.24 — CURRENT.md`
+- `Meridian Officer Exchange/Virgil/Active Sources/Virgil — Macro Narrative & Continuity Officer — Officer Charter v2.11 — CURRENT.md`
+- `Meridian Officer Exchange/Virgil/Active Sources/Virgil — Narrative Block Architecture — Reusable Triggered Method v2.1 — CURRENT.md`

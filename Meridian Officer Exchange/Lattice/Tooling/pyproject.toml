@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meridian-tools"
+version = "0.1.0"
+description = "Meridian local control-plane schemas, Tier 1/2/3 evals, and SR5 hybrid RAG CLI"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pydantic==2.14.4",
+    "fastembed==0.10.0",
+    "numpy==2.5.5",
+    "sqlite-vec==0.1.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[project.scripts]
+meridian-ctl = "meridian_tools.ctl.cli:main"
+meridian-evals = "meridian_tools.evals.cli:main"
+sr5-search = "meridian_tools.rag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["meridian_tools*"]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider -q"
+testpaths = ["tests"]

@@ -1,0 +1,183 @@
+{
+  "schema": "meridian.sr5_corpus_config/1",
+  "edition": "SR5",
+  "default_strip_patterns": [
+    "^InMediaRes Productions LLC \\(Order #\\d+\\)$",
+    "^Order #\\d+$"
+  ],
+  "default_running_header_patterns": [
+    "^>>\\s*[A-Z0-9 &:'\\.\\-]{3,50}\\s*<<$"
+  ],
+  "books": [
+    {
+      "book_id": "core",
+      "source_file": "shadowrunfiftheditioncorerulebook_V2.txt",
+      "book_title": "Shadowrun Fifth Edition Core Rulebook",
+      "domain_tags": ["core", "rules", "chargen", "combat", "essence", "magic", "matrix", "rigging", "gear"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "runfaster",
+      "source_file": "runfaster.txt",
+      "book_title": "Run Faster",
+      "domain_tags": ["chargen", "qualities", "metavariants", "infected", "contacts", "lifestyles"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "chromeflesh",
+      "source_file": "chromeflesh.txt",
+      "book_title": "Chrome Flesh",
+      "domain_tags": ["cyberware", "bioware", "genetech", "nanotech", "drugs", "augmentation"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "runandgun",
+      "source_file": "runandgun.txt",
+      "book_title": "Run & Gun",
+      "domain_tags": ["combat", "firearms", "melee", "armor", "tactics", "called_shots"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "streetlethal",
+      "source_file": "streetlethal.txt",
+      "book_title": "Street Lethal",
+      "domain_tags": ["combat", "firearms", "armor", "tactics", "gear"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "streetgrimoire",
+      "source_file": "streetgrimoire.txt",
+      "book_title": "Street Grimoire",
+      "domain_tags": ["magic", "spells", "rituals", "spirits", "traditions", "adepts", "initiation"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "forbiddenarcana",
+      "source_file": "forbiddenarcana.txt",
+      "book_title": "Forbidden Arcana",
+      "domain_tags": ["magic", "spells", "traditions", "alchemy", "metamagic"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "datatrails",
+      "source_file": "datatrails.txt",
+      "book_title": "Data Trails",
+      "domain_tags": ["matrix", "hacking", "hosts", "technomancers", "decks"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "killcode",
+      "source_file": "killcode.txt",
+      "book_title": "Kill Code",
+      "domain_tags": ["matrix", "hacking", "technomancers", "decks", "programs"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "rigger5",
+      "source_file": "rigger5.txt",
+      "book_title": "Rigger 5.0",
+      "domain_tags": ["rigging", "vehicles", "drones", "modifications", "repair"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "howlingshadows",
+      "source_file": "howlingshadows.txt",
+      "book_title": "Howling Shadows",
+      "domain_tags": ["critters", "paranormal", "ecology", "spirits"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "completetrog",
+      "source_file": "completetrog.txt",
+      "book_title": "The Complete Trog",
+      "domain_tags": ["culture", "orks", "trolls", "orzet", "metatypes"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "marketpanic",
+      "source_file": "marketpanic.txt",
+      "book_title": "Market Panic",
+      "domain_tags": ["corporations", "big_ten", "lore", "culture"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "seattlesprawl",
+      "source_file": "seattlesprawl.txt",
+      "book_title": "Seattle Sprawl",
+      "domain_tags": ["seattle", "locations", "gangs", "security", "lore"],
+      "spoiler_gm": false,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "stolensouls",
+      "source_file": "stolensouls.txt",
+      "book_title": "Stolen Souls",
+      "domain_tags": ["cfd", "extractions", "manhattan", "metaplot", "lore"],
+      "spoiler_gm": true,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "darkterrors",
+      "source_file": "darkterrors.txt",
+      "book_title": "Dark Terrors",
+      "domain_tags": ["occult", "insect_spirits", "shedim", "monads", "metaplot"],
+      "spoiler_gm": true,
+      "conditional_canon": false,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    },
+    {
+      "book_id": "serratededge",
+      "source_file": "serratededge.txt",
+      "book_title": "Denver: Serrated Edge",
+      "domain_tags": ["denver", "adventure", "locations", "lore"],
+      "spoiler_gm": true,
+      "conditional_canon": true,
+      "strip_patterns": [],
+      "running_header_patterns": []
+    }
+  ]
+}

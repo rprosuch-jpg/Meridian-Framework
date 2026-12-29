@@ -1,34 +1,34 @@
-# Geminian — Multi-Agent Governance & Control-Plane Showcase (v6.37)
+# Meridian Framework — Multi-Agent Governance & Control-Plane Showcase (v6.72)
 
-> Non-authoritative architectural snapshot exported from live Geminian (v6.37).
-> Creative manuscripts, character dossiers/sheets, personal-assistant files (Iris), copyrighted sourcebooks, and local runtime state (.geminian_runtime/) are intentionally omitted.
+> Non-authoritative architectural snapshot exported from live Meridian (v6.72).
+> Creative manuscripts, character dossiers/sheets, personal-assistant files (Iris), copyrighted sourcebooks, and local runtime state (.meridian_runtime/) are intentionally omitted.
 > Real workspace-relative paths are preserved so internal references resolve directly.
 
 ## Recommended Reading Order (Control Plane First)
 1. GEMINI.md — Always-on workspace rules, safety boundaries, and handoff conventions.
-2. Geminian — Governance Sources/Canonical Registry v6.37 — CURRENT.md — Sole CURRENT authority index of registered roles, owners, and paths.
-3. Geminian — Governance Sources/Geminian Family Charter v3.10 — CURRENT.md — Jurisdictions of all 11 permanent officers, Work rooms, firewalls, and release delegations.
-4. Geminian — Governance Sources/Project Topology & Handoff Map v3.7 — CURRENT.md — Conceptual routing across specialist branches.
-5. Geminian Officer Exchange/Geminian Officer Exchange — Source Dependency & Handoff Map v8.16 — CURRENT.md — Source resolution algorithm, 2-turn batched bootstrap, and Bounded Subagent Fast-Path.
+2. Meridian — Governance Sources/Canonical Registry v6.72 — CURRENT.md — Sole CURRENT authority index of registered roles, owners, and paths.
+3. Meridian — Governance Sources/Meridian Family Charter v3.13 — CURRENT.md — Jurisdictions of all 11 permanent officers, Work rooms, firewalls, and release delegations.
+4. Meridian — Governance Sources/Project Topology & Handoff Map v3.7 — CURRENT.md — Conceptual routing across specialist branches.
+5. Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.20 — CURRENT.md — Source resolution algorithm, 2-turn batched bootstrap, and Bounded Subagent Fast-Path.
 
 ## Execution, Transport & Mutation Standards
-6. Geminian Officer Exchange/Lattice/Active Sources/Geminian — File Mutation & Publication Standard v3.4 — CURRENT.md
-7. Geminian Officer Exchange/Lattice/Active Sources/Geminian — Subagent & Handoff Transport Standard v4.14 — CURRENT.md
-8. Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.17 — CURRENT.md
-9. Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.4 — CURRENT.md
-10. Geminian Officer Exchange/Lattice/Production Artifacts/Work Execution/Work — Final Prose Refinement Protocol v3.5 — CURRENT.md
+6. Meridian Officer Exchange/Lattice/Active Sources/Meridian — File Mutation & Publication Standard v3.6 — CURRENT.md
+7. Meridian Officer Exchange/Lattice/Active Sources/Meridian — Subagent & Handoff Transport Standard v4.23 — CURRENT.md
+8. Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.25 — CURRENT.md
+9. Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.9 — CURRENT.md
+10. Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Work — Final Prose Refinement Protocol v3.7 — CURRENT.md
 
 ## Python Control-Plane Tooling, Schemas & Evals
-11. Geminian Officer Exchange/Lattice/Tooling/README.md — Overview of geminian-ctl, geminian-evals, and sr5-search.
-12. Geminian Officer Exchange/Lattice/Tooling/pyproject.toml — Package layout and CLI entrypoints.
-13. Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/profiles.py — Mechanical firewall allowlists.
-14. Geminian Officer Exchange/Lattice/Tooling/geminian_tools/ctl/validate.py — Checkpoint control-block and cross-block validator.
-15. Geminian Officer Exchange/Lattice/Tooling/geminian_tools/lint/rules.py — Tier 1 deterministic lint rules (L01-L10).
-16. Geminian Officer Exchange/Lattice/Tooling/schemas/ — Generated JSON Schemas for structured subagent returns.
+11. Meridian Officer Exchange/Lattice/Tooling/README.md — Overview of meridian-ctl, meridian-evals, and sr5-search.
+12. Meridian Officer Exchange/Lattice/Tooling/pyproject.toml — Package layout and CLI entrypoints.
+13. Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/profiles.py — Mechanical firewall allowlists.
+14. Meridian Officer Exchange/Lattice/Tooling/meridian_tools/ctl/validate.py — Checkpoint control-block and cross-block validator.
+15. Meridian Officer Exchange/Lattice/Tooling/meridian_tools/lint/rules.py — Tier 1 deterministic lint rules (L01-L10).
+16. Meridian Officer Exchange/Lattice/Tooling/schemas/ — Generated JSON Schemas for structured subagent returns.
 
 ## Thin Skill Entrypoints & Officer Charters
 17. .agents/skills/ — 12 thin SKILL.md entrypoints (11 permanent officers + disposable Work).
-18. Geminian Officer Exchange/<Officer>/Active Sources/ — CURRENT Officer Charters and core operational methods.
+18. Meridian Officer Exchange/<Officer>/Active Sources/ — CURRENT Officer Charters and core operational methods.
 
 ## Complete File Inventory
 - SHOWCASE_MANIFEST.md — Sorted list of every exported workspace-relative path and explicit exclusions.

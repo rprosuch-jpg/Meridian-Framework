@@ -1,5 +1,5 @@
 # Local runtime, caches, indexes, and model weights
-.geminian_runtime/
+.meridian_runtime/
 __pycache__/
 .pytest_cache/
 *.egg-info/

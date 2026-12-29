@@ -1,0 +1,57 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "meridian.inbox_envelope/1",
+      "default": "meridian.inbox_envelope/1",
+      "title": "Schema",
+      "type": "string"
+    },
+    "date": {
+      "minLength": 1,
+      "title": "Date",
+      "type": "string"
+    },
+    "from_officer": {
+      "minLength": 1,
+      "title": "From Officer",
+      "type": "string"
+    },
+    "to_officer": {
+      "minLength": 1,
+      "title": "To Officer",
+      "type": "string"
+    },
+    "workstream": {
+      "minLength": 1,
+      "title": "Workstream",
+      "type": "string"
+    },
+    "lifecycle_status": {
+      "minLength": 1,
+      "title": "Lifecycle Status",
+      "type": "string"
+    },
+    "disposition_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Disposition Note"
+    }
+  },
+  "required": [
+    "date",
+    "from_officer",
+    "to_officer",
+    "workstream",
+    "lifecycle_status"
+  ],
+  "title": "InboxEnvelope",
+  "type": "object"
+}
