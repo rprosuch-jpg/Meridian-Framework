@@ -1,17 +1,17 @@
 # SHOWCASE MANIFEST — MERIDIAN FRAMEWORK ARCHITECTURE EXPORT
 
 - **Snapshot Status:** Non-authoritative GitHub Architecture Showcase
-- **Export Timestamp (UTC):** `2026-12-29T22:27:45Z`
-- **Source Registry:** `Canonical Registry v6.72 — CURRENT.md` (`v6.72`)
-- **Total Exported Source Files:** `121` (+ 4 generated root wrappers: `README.md`, `llms.txt`, `.gitignore`, `SHOWCASE_MANIFEST.md`)
-- **Total Repository Files:** `125`
+- **Export Timestamp (UTC):** `2026-12-29T23:53:48Z`
+- **Source Registry:** `Canonical Registry v6.75 — CURRENT.md` (`v6.75`)
+- **Total Exported Source Files:** `120` (+ 4 generated root wrappers: `README.md`, `llms.txt`, `.gitignore`, `SHOWCASE_MANIFEST.md`)
+- **Total Repository Files:** `124`
 
 ## Explicit Exclusions
 - ``Shadowrun Books/`` (``.pdf`` rulebooks and ``.txt`` extracts — zero copyrighted text)
 - ``.meridian_runtime/`` (``sr5.sqlite``, ONNX models, Python venv, eval outputs, caches)
 - ``Meridian — Characters/``, ``Meridian — Prose/``, ``Meridian Officer Exchange/Inboxes/``, ``Meridian Officer Exchange/Archive/``, ``Meridian Officer Exchange/Production Rooms/``, top-level ``Archive/``
 - ``.agents/skills/iris/`` and any external ``Personal Assistant — Local/`` artifacts
-- Creative/domain-specific exclusions: ``Sensuality Voice``, ``Combat Voice``, ``Clara — Adult Presentation Guardrail``, ``Clara — Embodiment Protocol``, ``Clara`` visual/portrait guides, ``Atlas`` Run/Place/Competency guides, ``Shadowrun_baseline.md``, ``Seattle 2075*``, ``Lexicon*``, ``Story_repertoire.md``, ``Atlas — Sixth World Name Database``, ``Character_capability.md``, ``Rufus — Shadowrun Ability-Rating Interpretations``, ``Scourge — Genre Competency Guide/Switchboard``, ``RELEASE PENDING`` drafts
+- Creative/domain-specific exclusions: ``Sensuality Voice``, ``Combat Voice``, ``Clara — Adult Presentation Guardrail``, ``Clara — Embodiment Protocol``, ``Clara`` visual/portrait guides, ``Atlas`` Run/Place/Competency guides, ``Shadowrun_baseline.md``, ``Seattle 2075*``, ``Lexicon*``, ``Story_repertoire.md``, ``Atlas — Sixth World Name Database``, ``Character_capability.md``, ``Rufus — Shadowrun Ability-Rating Interpretations``, ``Scourge — Genre Competency Guide/Switchboard``, ``Scourge — Long Prose Editorial Analysis``, ``RELEASE PENDING`` drafts
 - Zero ``.gdoc``, ``.pdf``, ``.sqlite``, ``.db``, ``.pyc``, ``SUPERSEDED``, ``ARCHIVE``, or ``DELETE_GDOC`` files
 
 ## Included Workspace-Relative Paths (Sorted)
@@ -28,26 +28,25 @@
 - `.agents/skills/virgil/SKILL.md`
 - `.agents/skills/work/SKILL.md`
 - `GEMINI.md`
-- `Meridian — Governance Sources/Canonical Registry v6.72 — CURRENT.md`
-- `Meridian — Governance Sources/Meridian Family Charter v3.13 — CURRENT.md`
-- `Meridian — Governance Sources/Project Topology & Handoff Map v3.7 — CURRENT.md`
-- `Meridian Officer Exchange/Archibald/Active Sources/Archibald — Records Cleanup & Closure Protocol v3.3 — CURRENT.md`
+- `Meridian — Governance Sources/Canonical Registry v6.75 — CURRENT.md`
+- `Meridian — Governance Sources/Meridian Family Charter v3.14 — CURRENT.md`
+- `Meridian Officer Exchange/Archibald/Active Sources/Archibald — Records Cleanup & Closure Protocol v3.4 — CURRENT.md`
 - `Meridian Officer Exchange/Archibald/Active Sources/Archibald — Records Officer — Officer Charter v2.4 — CURRENT.md`
 - `Meridian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Lore Officer — Officer Charter v2.6 — CURRENT.md`
 - `Meridian Officer Exchange/Atlas/Active Sources/Atlas — Shadowrun Source Switchboard v1.5 — CURRENT.md`
 - `Meridian Officer Exchange/Bastion/Active Sources/Bastion — Literary Quality & Dramatic Direction Officer — Officer Charter v3.3 — CURRENT.md`
 - `Meridian Officer Exchange/Clara/Active Sources/Clara — Visualization Officer — Officer Charter v2.5 — CURRENT.md`
-- `Meridian Officer Exchange/Compass/Active Sources/Compass — Project Triage & Routing — Officer Charter v2.5 — CURRENT.md`
+- `Meridian Officer Exchange/Compass/Active Sources/Compass — Project Triage & Routing — Officer Charter v2.6 — CURRENT.md`
 - `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Authority Architecture v1.6 — CURRENT.md`
 - `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Compression Guide v1.0 — CURRENT.md`
 - `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Dossier Creation Guide v1.2 — CURRENT.md`
 - `Meridian Officer Exchange/Forge/Active Sources/Forge — Character Officer — Officer Charter v2.8 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Cleanup Candidate Register — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Meridian Brain Reconstruction Procedure — CURRENT.md`
-- `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Officer Activation Manual v1.5 — CURRENT.md`
-- `Meridian Officer Exchange/Lattice/Active Sources/Lattice — Systems Officer — Officer Charter v2.6 — CURRENT.md`
-- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — File Mutation & Publication Standard v3.6 — CURRENT.md`
-- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — Subagent & Handoff Transport Standard v4.23 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/LATTICE — Officer Activation Manual v1.6 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Lattice — Systems Officer — Officer Charter v2.7 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — File Mutation & Publication Standard v3.7 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Active Sources/Meridian — Subagent & Handoff Transport Standard v4.25 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Ritual Banality Avoidance — v1.0 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Core Framework/Direction — Tension, Pacing, Setup and Payoff — v1.3 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Direction — Final Manuscript Inquisition — v1.3 — CURRENT.md`
@@ -56,7 +55,7 @@
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Provisional NPC Disposition Matrix v1.0 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Lattice — Narrative Prose Generation Required Source Bill v6.9 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Literary_voice — v1.91 — CURRENT.md`
-- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.25 — CURRENT.md`
+- `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Universal Work Execution Protocol v10.27 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Production Artifacts/Work Execution/Work — Final Prose Refinement Protocol v3.7 — CURRENT.md`
 - `Meridian Officer Exchange/Lattice/Tooling/evals/bench/sr5_queries.json`
 - `Meridian Officer Exchange/Lattice/Tooling/evals/fixtures/F01_control.json`
@@ -127,7 +126,7 @@
 - `Meridian Officer Exchange/Lattice/Tooling/tests/test_lint.py`
 - `Meridian Officer Exchange/Lattice/Tooling/tests/test_models.py`
 - `Meridian Officer Exchange/Lattice/Tooling/tests/test_rag.py`
-- `Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.20 — CURRENT.md`
+- `Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.22 — CURRENT.md`
 - `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Character-Build Research Procedure v1.4 — CURRENT.md`
 - `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Mechanical Sheet Consolidation Guide v1.1 — CURRENT.md`
 - `Meridian Officer Exchange/Rufus/Active Sources/Rufus — Rules & Mechanics Officer — Officer Charter v1.9 — CURRENT.md`

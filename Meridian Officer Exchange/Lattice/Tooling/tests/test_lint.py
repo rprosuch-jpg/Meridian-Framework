@@ -116,3 +116,63 @@ def test_l11_registry_hygiene_catches_multi_release_and_bloated_rows(tmp_path: P
     assert len(l11_msgs) == 2
     assert any("2 release entries" in m for m in l11_msgs)
     assert any("changelog/diff phrasing" in m for m in l11_msgs)
+
+
+def test_l12_governance_budgets_catches_bloated_skill_boot_set_and_46kb_file(tmp_path: Path):
+    repo = _make_clean_repo(tmp_path)
+    # 1. Bloated skill (> 5,632 bytes) -> FAIL
+    sk = repo / ".agents" / "skills" / "work" / "SKILL.md"
+    sk.parent.mkdir(parents=True)
+    sk.write_text("# Work\n" + ("x" * 6000), encoding="utf-8")
+
+    # 2. Oversized single-read governance file (> 46,080 bytes) -> WARN
+    gov_big = repo / "Meridian Officer Exchange" / "Lattice" / "Active Sources" / "BigGuide v1.0 — CURRENT.md"
+    gov_big.write_text("# Big\n" + ("y" * 47000), encoding="utf-8")
+
+    # 3. Bloated shared core boot set (> 78,000 bytes) -> FAIL
+    fam = repo / "Meridian — Governance Sources" / "Meridian Family Charter v3.14 — CURRENT.md"
+    fam.write_text("# Family\n" + ("z" * 40000), encoding="utf-8")
+    emap = repo / "Meridian Officer Exchange" / "Meridian Officer Exchange — Source Dependency & Handoff Map v8.21 — CURRENT.md"
+    emap.write_text("# Map\n" + ("w" * 40000), encoding="utf-8")
+
+    rep = run_tier1_lints(repo, save_report=False)
+    assert not rep["ok"]
+    l12_fails = [f for f in rep["findings"] if f["rule_id"] == "L12" and f["severity"] == "FAIL"]
+    l12_warns = [f for f in rep["findings"] if f["rule_id"] == "L12" and f["severity"] == "WARN"]
+    assert any("thin-skill budget" in f["message"] for f in l12_fails)
+    assert any("Shared core boot set" in f["message"] for f in l12_fails)
+    assert any("46 KB" in f["message"] for f in l12_warns)
+
+
+def test_l11_retired_authority_reference_guard(tmp_path: Path):
+    repo = _make_clean_repo(tmp_path)
+    doc = repo / "Meridian Officer Exchange" / "Lattice" / "Active Sources" / "Doc v1.0 — CURRENT.md"
+    # Header-only Release scope mention (lines 1..10) is permitted under File Mutation §2.6
+    doc.write_text(
+        "# Doc v1.0 — CURRENT\n"
+        "**Release scope:** Removes retired Project Topology & Handoff Map reference.\n"
+        + ("\n" * 10)
+        + "Clean body text.\n",
+        encoding="utf-8",
+    )
+    rep_ok = run_tier1_lints(repo, save_report=False)
+    assert rep_ok["ok"], rep_ok["findings"]
+
+    # Body mention (after line 10) in a registered CURRENT file -> FAIL
+    doc.write_text(
+        "# Doc v1.0 — CURRENT\n"
+        + ("\n" * 10)
+        + "See Project Topology & Handoff Map — CURRENT for routing.\n",
+        encoding="utf-8",
+    )
+    # Mention anywhere in a Meridian SKILL.md -> FAIL
+    sk = repo / ".agents" / "skills" / "lattice" / "SKILL.md"
+    sk.parent.mkdir(parents=True)
+    sk.write_text("# Lattice\nRead Project Topology & Handoff Map.\n", encoding="utf-8")
+
+    rep_bad = run_tier1_lints(repo, save_report=False)
+    assert not rep_bad["ok"]
+    l11_fails = [f for f in rep_bad["findings"] if f["rule_id"] == "L11" and f["severity"] == "FAIL"]
+    assert len(l11_fails) == 2
+    assert any("live registered body" in f["message"] for f in l11_fails)
+    assert any("in skill" in f["message"] for f in l11_fails)

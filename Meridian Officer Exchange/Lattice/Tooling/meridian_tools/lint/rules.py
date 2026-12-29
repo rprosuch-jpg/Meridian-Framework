@@ -1,4 +1,4 @@
-"""Deterministic Tier 1 lint rules L01 through L11."""
+"""Deterministic Tier 1 lint rules L01 through L12."""
 
 from __future__ import annotations
 
@@ -32,11 +32,17 @@ _HEAVY_DIR_NAMES = {"__pycache__", ".pytest_cache", "venv", ".venv"}
 _HEAVY_EXTS = {".sqlite", ".sqlite3", ".npy", ".onnx"}
 _REG_MAX_BYTES = 25_000
 _REG_MAX_TRIGGER_CHARS = 120
+_SKILL_MAX_BYTES = 5_632
+_CORE_BOOT_MAX_BYTES = 78_000
+_SINGLE_READ_MAX_BYTES = 46_080
 _REG_RELEASE_BULLET_RE = re.compile(r"^\s*-\s+\*\*v\d+\.\d+\b")
 _REG_INVENTORY_ROW_RE = re.compile(r"^\s*-\s+.+\|\s+.+\|\s+`[^`]+`\s+\|\s+.+\|\s+(.*)$")
 _REG_CHANGELOG_PHRASE_RE = re.compile(
     r"\b(preserves\s+v\d+\.\d+|replaces\s+v\d+\.\d+|adds\s+Stage\s+\d|closes\s+.{1,40}\bgaps)\b",
     re.IGNORECASE,
+)
+_RETIRED_AUTHORITY_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Project Topology & Handoff Map", re.compile(r"\bProject\s+Topology\s*&\s*Handoff\s+Map\b", re.IGNORECASE)),
 )
 
 
@@ -77,12 +83,12 @@ def _is_under_runtime(p: Path, root: Path) -> bool:
         return False
 
 
-def _load_exemptions(root: Path) -> set[str]:
+def _load_exemptions(root: Path, key: str = "l05_negative_canon_exempt_paths") -> set[str]:
     try:
         ex_path = resolve_tooling_root(root) / "evals" / "lint_exemptions.json"
         if ex_path.is_file():
             data = json.loads(ex_path.read_text(encoding="utf-8"))
-            return set(data.get("l05_negative_canon_exempt_paths", []))
+            return set(data.get(key, []))
     except Exception:
         pass
     return set()
@@ -488,4 +494,138 @@ def check_l11_registry_hygiene(root: Path) -> list[LintFinding]:
                 details={"release_lines": release_bullets},
             )
         )
+
+    # Retired-authority reference guard: live SKILL.md (all lines) and registered CURRENT .md bodies (after lines 1..10 Release scope header)
+    skills_dir = root / ".agents" / "skills"
+    if skills_dir.is_dir():
+        for sk in sorted(skills_dir.glob("*/SKILL.md")):
+            if sk.parent.name.lower() == "iris":
+                continue
+            sk_lines = sk.read_text(encoding="utf-8").splitlines()
+            for label, pat in _RETIRED_AUTHORITY_PATTERNS:
+                hit_lines = [idx for idx, ln in enumerate(sk_lines, start=1) if pat.search(ln)]
+                if hit_lines:
+                    findings.append(
+                        LintFinding(
+                            rule_id="L11",
+                            severity="FAIL",
+                            message=f"Retired authority '{label}' referenced in skill at line(s) {hit_lines[:8]}",
+                            path=_rel(sk, root),
+                            details={"retired_authority": label, "lines": hit_lines},
+                        )
+                    )
+
+    _, entries = parse_registry_file(reg_path)
+    seen_targets: set[Path] = set()
+    for e in entries:
+        target = (root / e.workspace_path).resolve()
+        if target in seen_targets or not target.is_file() or target.suffix.lower() != ".md":
+            continue
+        seen_targets.add(target)
+        body_lines = target.read_text(encoding="utf-8").splitlines()
+        for label, pat in _RETIRED_AUTHORITY_PATTERNS:
+            hit_lines = [idx for idx, ln in enumerate(body_lines[10:], start=11) if pat.search(ln)]
+            if hit_lines:
+                findings.append(
+                    LintFinding(
+                        rule_id="L11",
+                        severity="FAIL",
+                        message=f"Retired authority '{label}' referenced in live registered body at line(s) {hit_lines[:8]}",
+                        path=_rel(target, root),
+                        details={"retired_authority": label, "lines": hit_lines},
+                    )
+                )
+
+    return findings
+
+
+def check_l12_governance_budgets(root: Path) -> list[LintFinding]:
+    """Enforce thin-skill caps, shared core boot-set budget, and 46 KB single-read governance threshold."""
+    findings: list[LintFinding] = []
+
+    # 1. Thin skill ceiling (all Meridian skills; exclude external non-Meridian 'iris')
+    skills_dir = root / ".agents" / "skills"
+    if skills_dir.is_dir():
+        for sk in sorted(skills_dir.glob("*/SKILL.md")):
+            if sk.parent.name.lower() == "iris":
+                continue
+            b = sk.stat().st_size
+            if b > _SKILL_MAX_BYTES:
+                findings.append(
+                    LintFinding(
+                        rule_id="L12",
+                        severity="FAIL",
+                        message=f"Skill exceeds {_SKILL_MAX_BYTES}-byte thin-skill budget ({b} bytes)",
+                        path=_rel(sk, root),
+                        details={"bytes": b, "max_bytes": _SKILL_MAX_BYTES},
+                    )
+                )
+
+    # 2. Aggregate shared core boot-set ceiling
+    core_files: list[Path] = []
+    gemini = root / "GEMINI.md"
+    if gemini.is_file():
+        core_files.append(gemini)
+    regs = find_current_registries(root)
+    if len(regs) == 1:
+        core_files.append(regs[0])
+    gov = root / "Meridian — Governance Sources"
+    if gov.is_dir():
+        core_files.extend(sorted(gov.glob("Meridian Family Charter*CURRENT.md"))[:1])
+    ex = root / "Meridian Officer Exchange"
+    if ex.is_dir():
+        core_files.extend(sorted(ex.glob("*Source Dependency & Handoff Map*CURRENT.md"))[:1])
+        lat_act = ex / "Lattice" / "Active Sources"
+        if lat_act.is_dir():
+            core_files.extend(sorted(lat_act.glob("Meridian — File Mutation & Publication Standard*CURRENT.md"))[:1])
+
+    if core_files:
+        total_bytes = sum(p.stat().st_size for p in core_files)
+        if total_bytes > _CORE_BOOT_MAX_BYTES:
+            findings.append(
+                LintFinding(
+                    rule_id="L12",
+                    severity="FAIL",
+                    message=f"Shared core boot set exceeds {_CORE_BOOT_MAX_BYTES}-byte budget ({total_bytes} bytes across {len(core_files)} files)",
+                    details={
+                        "total_bytes": total_bytes,
+                        "max_bytes": _CORE_BOOT_MAX_BYTES,
+                        "files": {_rel(p, root): p.stat().st_size for p in core_files},
+                    },
+                )
+            )
+
+    # 3. Single-read durable governance ceiling (46 KB, mechanizing Archibald §4.5; WARN so Director/Archibald can schedule compression)
+    exempt = _load_exemptions(root, "l12_slice_only_exempt_paths")
+    scan_dirs: list[Path] = []
+    if gov.is_dir():
+        scan_dirs.append(gov)
+    if ex.is_dir():
+        for p in ex.rglob("Active Sources"):
+            if p.is_dir() and "Archive" not in p.parts:
+                scan_dirs.append(p)
+        prod = ex / "Lattice" / "Production Artifacts"
+        if prod.is_dir():
+            scan_dirs.append(prod)
+
+    seen: set[str] = set()
+    for d in scan_dirs:
+        for f in sorted(d.rglob("*.md")):
+            if "Archive" in f.parts:
+                continue
+            rel = _rel(f, root)
+            if rel in seen or rel in exempt:
+                continue
+            seen.add(rel)
+            b = f.stat().st_size
+            if b > _SINGLE_READ_MAX_BYTES:
+                findings.append(
+                    LintFinding(
+                        rule_id="L12",
+                        severity="WARN",
+                        message=f"Single-read governance/method file exceeds {_SINGLE_READ_MAX_BYTES}-byte (46 KB) threshold ({b} bytes); flag for compression or slice-only classification",
+                        path=rel,
+                        details={"bytes": b, "max_bytes": _SINGLE_READ_MAX_BYTES},
+                    )
+                )
     return findings

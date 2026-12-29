@@ -22,6 +22,7 @@ from .rules import (
     check_l09_inbox_filenames,
     check_l10_drive_hygiene,
     check_l11_registry_hygiene,
+    check_l12_governance_budgets,
 )
 
 
@@ -44,6 +45,7 @@ def run_tier1_lints(
     findings.extend(check_l09_inbox_filenames(root))
     findings.extend(check_l10_drive_hygiene(root))
     findings.extend(check_l11_registry_hygiene(root))
+    findings.extend(check_l12_governance_budgets(root))
 
     fail_count = sum(1 for f in findings if f.severity == "FAIL")
     warn_count = sum(1 for f in findings if f.severity == "WARN")

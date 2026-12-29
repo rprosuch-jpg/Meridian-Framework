@@ -9,7 +9,7 @@
 ## 1. Purpose & Authority Boundary
 This tooling adds three local capabilities **without changing Meridian's deterministic authority model**:
 1. **Control-Plane Schemas (`meridian-ctl`):** Strict Pydantic v2 validation (`extra="forbid"`) and consumer-profile firewall enforcement for fenced `json meridian:<block>` control blocks inside `*_CHECKPOINT.md`. Manuscripts, dossiers, sheets, Charters, and craft voices stay raw UTF-8 `.md`.
-2. **Tiered Evals (`meridian-evals`):** Tier 1 zero-cost deterministic lints (`L01–L10`), Tier 2 blind golden fixture replay (16 synthetic defect/control pairs), and Tier 3 synthetic Phase 4 canary. Evals gate contract compliance and known regressions—**never** prose length, style scores, or word-count quotas.
+2. **Tiered Evals (`meridian-evals`):** Tier 1 zero-cost deterministic lints (`L01–L12`), Tier 2 blind golden fixture replay (16 synthetic defect/control pairs), and Tier 3 synthetic Phase 4 canary. Evals gate contract compliance and known regressions—**never** prose length, style scores, or word-count quotas.
 3. **SR5 Hybrid RAG (`sr5-search`):** Local-only hybrid retrieval (SQLite `FTS5` BM25 + `sqlite-vec` ONNX `BAAI/bge-small-en-v1.5` 384d + RRF `k=10`) strictly over `Shadowrun Books/*.txt`. Every hit carries `evidence_label: "UNVERIFIED_LOCATOR"` and must be verified by direct slice read (`≤400` lines) before assigning an Atlas Switchboard label (`SECTION-VERIFIED` / `RULE-VERIFIED`).
 
 **Hard Preserve:** Zero vector indexing of `Canonical Registry`, Charters, Forge dossiers, Rufus sheets, checkpoints, or manuscripts. Zero `.pdf` reads. Zero copyrighted text in Drive-synced files.
@@ -44,7 +44,7 @@ This tooling adds three local capabilities **without changing Meridian's determi
 - `meridian-ctl editorial compile <units...> --out <book.md> [--book-title <title>] [--verify-hashes <json>]` — deterministically compiles modular working units into one UTF-8 book `.md` (enforcing zero residual standalone headers/draft banners, sequential chapter numbering, word-count parity, and compiled boundary map).
 
 ### `meridian-evals`
-- `meridian-evals lint [--l04-fail]` — runs `L01–L10` (~1.5s, $0).
+- `meridian-evals lint [--l04-fail]` — runs `L01–L12` (~1.5s, $0).
 - `meridian-evals tier2 manifest [--pillar <keyword>]` — builds blind fixture manifest in runtime scratch.
 - `meridian-evals tier2 score <results_dir> [--save-baseline]` — computes schema validity %, defect recall, control FP %, and firewall leaks (must be `0`).
 - `meridian-evals tier3 prepare` — creates frozen synthetic canary run in `.meridian_runtime/scratch/canary_run/`.

@@ -17,7 +17,7 @@ Rebuild a clean, portable Meridian institutional export package (`BRAIN-EXPORT/`
 
 ## Export Package Structure
 - **`00 — Workspace Root & Skills`:** Root `GEMINI.md` and `.agents/skills/*/SKILL.md` (excluding external non-Meridian personal-assistant skills unless requested).
-- **`01 — Governance & Navigation`:** Sole `CURRENT` `Canonical Registry`, `Meridian Family Charter`, `Project Topology & Handoff Map`, `Meridian Officer Exchange — Source Dependency & Handoff Map`, and `Meridian Founding Notes.md`.
+- **`01 — Governance & Navigation`:** Sole `CURRENT` `Canonical Registry`, `Meridian Family Charter`, `Meridian Officer Exchange — Source Dependency & Handoff Map`, and `Meridian Founding Notes.md`.
 - **`02 — Production Artifacts & Work Runtime`:** All `CURRENT` registered carriers under `Meridian Officer Exchange/Lattice/Production Artifacts/` (`Work Execution/`, `Literary Methods/`, `Combat & Capabilities/`, `Setting References/`, `Core Framework/`).
 - **`03 — Shared Systems`:** All `CURRENT` Lattice standards in `Meridian Officer Exchange/Lattice/Active Sources/` (`File Mutation & Publication Standard`, `Subagent & Handoff Transport Standard`, `Officer Activation Manual`, `Cleanup Candidate Register`, and this `Brain Reconstruction Procedure`) plus `Meridian Officer Exchange/Lattice/Tooling/` source files (`.py`, `.toml`, `README.md`, generated `schemas/`, synthetic `evals/`, `tests/`—excluding any caches).
 - **`04 — Officers`:** One subfolder per active permanent officer containing their `CURRENT` Officer Charter and `CURRENT` owned `Active Sources/`.

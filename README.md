@@ -1,6 +1,6 @@
 # Meridian Framework — Multi-Agent Governance & Production Architecture Showcase
 
-> **Non-authoritative snapshot** exported from live `Canonical Registry v6.72 — CURRENT` on `2026-12-29T22:27:45Z`.  
+> **Non-authoritative snapshot** exported from live `Canonical Registry v6.75 — CURRENT` on `2026-12-29T23:53:48Z`.  
 > Creative manuscripts, character dossiers/sheets, personal-assistant files, copyrighted sourcebooks, and local runtime caches are intentionally excluded.
 
 Meridian is a local-first, Markdown-grounded multi-agent architecture designed for long-horizon collaborative fiction production in Antigravity Gemini. It keeps **authority on disk**, isolates context across clean-room phases, enforces adversarial firewalls mechanically, and backs prose workflows with lightweight Python control-plane tooling.
@@ -10,12 +10,12 @@ Meridian is a local-first, Markdown-grounded multi-agent architecture designed f
 ## Core Architectural Patterns
 
 ### 1. Single-Source-of-Truth Registry
-- Every permanent governance document, Officer Charter, method, and protocol is indexed once in [`Canonical Registry v6.72 — CURRENT.md`](<Meridian — Governance Sources/Canonical Registry v6.72 — CURRENT.md>).
+- Every permanent governance document, Officer Charter, method, and protocol is indexed once in [`Canonical Registry v6.75 — CURRENT.md`](<Meridian — Governance Sources/Canonical Registry v6.75 — CURRENT.md>).
 - Evergreen skills and navigation maps reference dependencies by **functional role + owner + directory** rather than hardcoding version numbers.
 - Supersession follows a strict transaction order: **publish successor -> verify by readback -> archive predecessor intact -> update Canonical Registry LAST**.
 
 ### 2. 11 Specialist Officers + Disposable `Work` Rooms
-Jurisdiction is split across 11 permanent specialist branches defined in [`Meridian Family Charter v3.13 — CURRENT.md`](<Meridian — Governance Sources/Meridian Family Charter v3.13 — CURRENT.md>)—each initialized via a thin `.agents/skills/<officer>/SKILL.md` entrypoint:
+Jurisdiction is split across 11 permanent specialist branches defined in [`Meridian Family Charter v3.14 — CURRENT.md`](<Meridian — Governance Sources/Meridian Family Charter v3.14 — CURRENT.md>)—each initialized via a thin `.agents/skills/<officer>/SKILL.md` entrypoint:
 
 | Role | Officer | Core Domain |
 |---|---|---|
@@ -53,11 +53,11 @@ Substantial stories move across five isolated context windows (`1 -> 2 -> 3 -> 4
 
 ---
 
-## Verified Control-Plane Tooling (`v6.72`)
+## Verified Control-Plane Tooling (`v6.75`)
 Source lives in [`Meridian Officer Exchange/Lattice/Tooling/`](<Meridian Officer Exchange/Lattice/Tooling/README.md>) (**69 files**, **8 generated JSON Schemas**, **6 pytest suites**, **16 synthetic Tier 2 fixtures**). Local runtime state (`.meridian_runtime/`) is excluded from this repo.
 
-- **`meridian-ctl`** — Strict Pydantic v2 (`extra="forbid"`) validation and consumer-profile firewall enforcement for fenced `json meridian:<block>` control blocks in `*_CHECKPOINT.md`, plus SHA-256 hashing and schema-bound subagent return checks (max 2 repair retries via `send_message`).
-- **`meridian-evals`** — Tier 1 deterministic lints (`L01–L10`), Tier 2 blind golden fixture replay, and Tier 3 synthetic Phase 4 canary.
+- **`meridian-ctl`** — Strict Pydantic v2 (`extra="forbid"`) validation and consumer-profile firewall enforcement for fenced `json meridian:<block>` control blocks in `*_CHECKPOINT.md`, plus SHA-256 hashing, schema-bound subagent return checks (max 2 repair retries via `send_message`), and deterministic book-scale `editorial scan` / `editorial compile` utilities.
+- **`meridian-evals`** — Tier 1 deterministic lints (`L01–L12`), Tier 2 blind golden fixture replay, and Tier 3 synthetic Phase 4 canary.
   - Verified baseline (`2026-12-21T14:14:00.633078+00:00`): **16 synthetic fixtures** scored | **100.0% schema validity** | **6/8 defects caught (75.0% recall)** | **0/8 control false positives (0.0%)** | **0 firewall leaks**.
 - **`sr5-search`** — Local-only hybrid RAG locator (SQLite `FTS5` BM25 + `sqlite-vec` ONNX `BAAI/bge-small-en-v1.5` 384d + RRF `k=10`) strictly over local plain-text extracts. Every hit carries `evidence_label: "UNVERIFIED_LOCATOR"` requiring direct bounded slice verification.
 
@@ -66,4 +66,4 @@ Source lives in [`Meridian Officer Exchange/Lattice/Tooling/`](<Meridian Officer
 ## Repository Navigation
 - Start with [`llms.txt`](llms.txt) for the recommended curated reading order.
 - See [`SHOWCASE_MANIFEST.md`](SHOWCASE_MANIFEST.md) for export timestamp, exclusions, and the complete sorted file inventory.
-- Exact workspace-relative paths are preserved so internal cross-references in [`Canonical Registry v6.72 — CURRENT.md`](<Meridian — Governance Sources/Canonical Registry v6.72 — CURRENT.md>) and [`Meridian Officer Exchange — Source Dependency & Handoff Map v8.20 — CURRENT.md`](<Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.20 — CURRENT.md>) resolve directly.
+- Exact workspace-relative paths are preserved so internal cross-references in [`Canonical Registry v6.75 — CURRENT.md`](<Meridian — Governance Sources/Canonical Registry v6.75 — CURRENT.md>) and [`Meridian Officer Exchange — Source Dependency & Handoff Map v8.22 — CURRENT.md`](<Meridian Officer Exchange/Meridian Officer Exchange — Source Dependency & Handoff Map v8.22 — CURRENT.md>) resolve directly.

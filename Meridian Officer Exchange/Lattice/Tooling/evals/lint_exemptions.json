@@ -2,5 +2,18 @@
   "l05_negative_canon_exempt_paths": [
     "Meridian Officer Exchange/Lattice/Production Artifacts/Setting References/Atlas — Sixth World Name Database v1.0 — CURRENT.md"
   ],
-  "notes": "Exact workspace-relative paths exempt from L05 negative-canon scanning (e.g., files that define the negative-canon rule itself)."
+  "l12_slice_only_exempt_paths": [
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Combat & Capabilities/Character_capability.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Combat & Capabilities/Rufus — Shadowrun Ability-Rating Interpretations v1.7 — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Lexicon I — Operational   Actionable — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Lexicon II — Experiential   Descriptive — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Lexicon III — Dual-use Anchor Terms — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Lexicon Switchboard — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Scourge — Genre Competency Guide v2.2 — RUN — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Literary Methods/Story_repertoire.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Setting References/Atlas — Sixth World Name Database v1.0 — CURRENT.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Setting References/Seattle 2075 Unified Scene Reference — CURRENT — 2026-11-06.md",
+    "Meridian Officer Exchange/Lattice/Production Artifacts/Setting References/Shadowrun_baseline.md"
+  ],
+  "notes": "Exact workspace-relative paths exempt from L05 negative-canon scanning or L12 46 KB single-read governance size warnings (heavyweight search/slice-only references)."
 }

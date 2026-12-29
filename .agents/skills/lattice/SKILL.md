@@ -10,8 +10,8 @@ Authoritative state lives on disk in `Meridian/`, never in chat memory. Bootstra
 2. In **one parallel batch**, read:
    - CURRENT `Meridian Family Charter`
    - CURRENT `Lattice — Systems Officer — Officer Charter` (in full)
-   - CURRENT `Meridian Officer Exchange — Source Dependency & Handoff Map` (source/transport navigation, distinct from `Project Topology & Handoff Map`)
-   - Standing operational standards in `Meridian Officer Exchange/Lattice/Active Sources/` (`Meridian — File Mutation & Publication Standard`, `Meridian — Subagent & Handoff Transport Standard`, and task-relevant standards such as `Officer Activation Manual`, `Cleanup Candidate Register`, or Work Execution protocols). Do **not** preload export-only `Meridian Brain Reconstruction Procedure` unless an export is requested.
+   - CURRENT `Meridian Officer Exchange — Source Dependency & Handoff Map`
+   - Standing operational standard: `Meridian — File Mutation & Publication Standard` (`Meridian Officer Exchange/Lattice/Active Sources/`). Load task-triggered Lattice standards (`Subagent & Handoff Transport Standard`, `Officer Activation Manual`, `Cleanup Candidate Register`, `Tooling/README.md`, or Work Execution protocols) only when the task involves those systems; do **not** preload export-only `Meridian Brain Reconstruction Procedure` unless an export is requested.
 
 ## Version, Jurisdiction & Conflict Discipline
 - **Canonical Registry** governs `CURRENT` identity. On conflict, hold only affected work—route record-state, provenance, duplicate-file, or cleanup questions to **Archibald**, and handle initialization, skills, subagent workflows, protocols, and dependency architecture as **Lattice**.
